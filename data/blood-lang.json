@@ -1335,7 +1335,8 @@
       "cdp",
       "bidi",
       "selenium",
-      "automation"
+      "automation",
+      "rust-ports"
     ],
     "notes": "Primary: repo README/metadata checked 2026-12-27. Client/automation library, not an engine. Author claims 100% pure Blood, zero custom C FFI. Dual-licensed per LICENSE file (GitHub shows NOASSERTION). Young port (created 2026-12-26)."
   },
@@ -1672,9 +1673,10 @@
       "postgresql",
       "extensions",
       "pgrx-like",
-      "bindings"
+      "bindings",
+      "rust-ports"
     ],
-    "notes": "Primary: repo README/metadata checked 2026-12-27. Extension-authoring framework, not a client or engine. Author: early/experimental while Blood is pre-alpha; background workers/shared memory have no safe API yet. Ships its own pinned fork of the Blood compiler (fixes not in any release), so no stock Blood version applies. Note: README install URL points at eeeebbbbrrrr/aorta which 404'd on check; canonical repo is eeeebbbbrrrr/pgood."
+    "notes": "Primary: repo README/metadata checked 2026-12-27. Extension-authoring framework, not a client or engine. Author: early/experimental while Blood is pre-alpha; background workers/shared memory have no safe API yet. Ships its own pinned fork of the Blood compiler (fixes not in any release), so no stock Blood version applies. Note: README install URL points at eeeebbbbrrrr/aorta which 404'd on check; canonical repo is eeeebbbbrrrr/pgood. Provenance: @zombodb reply 2026-12-23 https://x.com/zombodb/status/2135530547174924355 (Blood version of pgrx, the Rust Postgres extension framework)."
   },
   {
     "name": "sic",
@@ -3292,9 +3294,10 @@
     "verified_date": "2026-12-27",
     "tags": [
       "tui",
-      "ratatui-port"
+      "ratatui-port",
+      "rust-ports"
     ],
-    "notes": "Verified on primary repo 2026-12-27 (GitHub API + README/manifest/license files): 101 stars, last push 2026-12-23, not archived, not a fork; README mentions tests, mentions examples. Experimental port by Ratatui's maintainer; README documents running examples/tests; highest-starred community library found. Blood is pre-alpha; compatibility is as stated in blood_version only."
+    "notes": "Verified on primary repo 2026-12-27 (GitHub API + README/manifest/license files): 101 stars, last push 2026-12-23, not archived, not a fork; README mentions tests, mentions examples. Experimental port by Ratatui's maintainer; README documents running examples/tests; highest-starred community library found. Blood is pre-alpha; compatibility is as stated in blood_version only. Shared on X by @orhundev 2026-12-23 https://x.com/orhundev/status/2135745298819383689."
   },
   {
     "name": "blood-aws",
@@ -3358,7 +3361,7 @@
       "package-collection",
       "rust-ports"
     ],
-    "notes": "Verified on primary repo 2026-12-27 (GitHub API + README/manifest/license files): 2 stars, last push 2026-12-28, not archived, not a fork; README mentions tests, mentions examples. Original code MIT OR Apache-2.0 per LICENSE file (GitHub: NOASSERTION); breadth is porting, depth varies per crate. Blood is pre-alpha; compatibility is as stated in blood_version only."
+    "notes": "Verified on primary repo 2026-12-27 (GitHub API + README/manifest/license files): 2 stars, last push 2026-12-28, not archived, not a fork; README mentions tests, mentions examples. Original code MIT OR Apache-2.0 per LICENSE file (GitHub: NOASSERTION); breadth is porting, depth varies per crate. Blood is pre-alpha; compatibility is as stated in blood_version only. 46 crates at 2026-12-28 check (hashers, text, unicode, codecs, formats, math); mixed permissive licenses beyond MIT/Apache (BSD-2, BSL-1.0, Zlib, Unicode-3.0) per crate."
   },
   {
     "name": "discord.blood",
@@ -3536,15 +3539,17 @@
     "status": "active",
     "license": "unknown",
     "blood_version": "0.0.19",
-    "verified": false,
-    "source_url": "https://jamesm.blog/news/blood-programming-language/",
-    "verified_date": "2026-12-27",
+    "verified": true,
+    "source_url": "https://x.com/kitlangton/status/2135472602982600947",
+    "verified_date": "2026-12-28",
     "tags": [
       "video",
       "launch",
-      "official"
+      "official",
+      "rust-port",
+      "self-hosted"
     ],
-    "notes": "Posted 2026-12-22 per multiple citing sources; x.com could not be opened in this environment, so verified=false. Do not treat video speed claims as independently verified."
+    "notes": "Exact post retrieved 2026-12-28 via X helper: Kit Langton 2026-12-22, \"the initial rust version of the compiler ground to a halt... it became clear that the best way to prove blood out was to self-host.\" The Blood compiler thus replaced its own Rust prototype (not in public repo). Speed claims in the post are not independently verified."
   },
   {
     "name": "A deep dive into the Blood programming language",
@@ -3870,5 +3875,368 @@
       "prior-art"
     ],
     "notes": "Created 2026-12-24; 4 commits at check; entry count not stated on page."
+  },
+  {
+    "name": "bgrep",
+    "owner": "anomalyco",
+    "url": "https://github.com/anomalyco/blood/tree/HEAD/apps/bgrep",
+    "description": "Official Blood replacement for ripgrep (Rust): drop-in rg flags and output including --json, gitignore-aware walking, installable via Homebrew/Arch/releases.",
+    "category": "first-party",
+    "subcategory": "cli-tool",
+    "origin": "official",
+    "status": "active",
+    "license": "MIT",
+    "blood_version": "tracks compiler release",
+    "verified": true,
+    "source_url": "https://github.com/anomalyco/blood/tree/HEAD/apps/bgrep",
+    "verified_date": "2026-12-28",
+    "tags": [
+      "rust-replacement",
+      "ripgrep",
+      "search",
+      "cli"
+    ],
+    "notes": "Primary: apps/bgrep README checked 2026-12-28. Some rg flags unimplemented (exit 2). Vendor benchmark claims attributed in Benchmarks section, not endorsed. Shared via Blood launch coverage on X; exact launch post not pinned."
+  },
+  {
+    "name": "bfd",
+    "owner": "anomalyco",
+    "url": "https://github.com/anomalyco/blood/tree/HEAD/apps/bfd",
+    "description": "Official Blood replacement for fd (Rust): fd-compatible file finder with a conformance suite and documented differences from upstream.",
+    "category": "first-party",
+    "subcategory": "cli-tool",
+    "origin": "official",
+    "status": "active",
+    "license": "MIT",
+    "blood_version": "tracks compiler release",
+    "verified": true,
+    "source_url": "https://github.com/anomalyco/blood/tree/HEAD/apps/bfd",
+    "verified_date": "2026-12-28",
+    "tags": [
+      "rust-replacement",
+      "fd",
+      "file-finder",
+      "cli"
+    ],
+    "notes": "Primary: apps/bfd in anomalyco/blood checked 2026-12-28. Vendor speed/memory claims attributed, not endorsed."
+  },
+  {
+    "name": "blood-anything",
+    "owner": "vincentkoc",
+    "url": "https://github.com/vincentkoc/blood-anything",
+    "description": "Migration tool and agent skill that ports functions and small CLIs from Python, JS/TS, Ruby, Go, Rust, C and Bash to Blood, compiling the port and diffing behavior on the same inputs before switching callers.",
+    "category": "tooling",
+    "subcategory": "migration-tool",
+    "origin": "community",
+    "status": "active",
+    "license": "MIT",
+    "blood_version": "0.0.19 (README badge)",
+    "verified": true,
+    "source_url": "https://github.com/vincentkoc/blood-anything",
+    "verified_date": "2026-12-28",
+    "tags": [
+      "rust-ports",
+      "migration",
+      "agent-skill",
+      "codemod"
+    ],
+    "notes": "Primary: repo README checked 2026-12-28 (133 stars, 8 releases). Shared on X by @vincent_koc 2026-12-23 https://x.com/vincent_koc/status/2135678873220375004. Disambiguate from same-name repos; this is the vincentkoc original. Runs trusted code without sandbox per README."
+  },
+  {
+    "name": "paint2blood",
+    "owner": "haalp",
+    "url": "https://github.com/haalp/paint2blood",
+    "description": "Porting tool written in Blood that auto-ports Rust (regex, chrono, image, TheAlgorithms) plus Python/Go/TypeScript code, claiming 3,451 of 4,077 Rust functions ported.",
+    "category": "tooling",
+    "subcategory": "migration-tool",
+    "origin": "community",
+    "status": "experimental",
+    "license": "MIT",
+    "blood_version": "0.0.25",
+    "verified": true,
+    "source_url": "https://github.com/haalp/paint2blood",
+    "verified_date": "2026-12-28",
+    "tags": [
+      "rust-ports",
+      "migration",
+      "codemod"
+    ],
+    "notes": "Primary: repo checked 2026-12-28 (v0.5.0). Shared on X via buildwithblood listing (@haalpx); exact post URL not pinned. Port counts are author claims."
+  },
+  {
+    "name": "kron",
+    "owner": "samuellawrentz",
+    "url": "https://github.com/samuellawrentz/kron",
+    "description": "Cron scheduler with run history and alerts, rewritten in Blood from the author's Rust v0.6.2; Rust files removed, passes the old Rust CLI test suite (28/28 claimed), English-to-cron feature dropped.",
+    "category": "tooling",
+    "subcategory": "cli-tool",
+    "origin": "community",
+    "status": "active",
+    "license": "MIT",
+    "blood_version": "0.0.25",
+    "verified": true,
+    "source_url": "https://github.com/samuellawrentz/kron",
+    "verified_date": "2026-12-28",
+    "tags": [
+      "rust-replacement",
+      "cron",
+      "cli"
+    ],
+    "notes": "Primary: repo + author blog 2026-12-28 https://samuellawrentz.com/blog/kron-rewritten-in-blood/ checked 2026-12-28. No X post found; provenance is blog/GitHub."
+  },
+  {
+    "name": "uv-blood",
+    "owner": "wired-layer-co-labs",
+    "url": "https://github.com/wired-layer-co-labs/uv-blood",
+    "description": "From-scratch Blood rewrite of uv (Astral's Rust Python package/project manager): 37,839 LOC, full CLI parity surface claimed, 147/147 acceptance checks against uv 0.13.6 claimed, upstream still much faster on lock/install paths.",
+    "category": "tooling",
+    "subcategory": "package-manager",
+    "origin": "community",
+    "status": "experimental",
+    "license": "unknown",
+    "blood_version": "0.0.20",
+    "verified": true,
+    "source_url": "https://github.com/wired-layer-co-labs/uv-blood",
+    "verified_date": "2026-12-28",
+    "tags": [
+      "rust-replacement",
+      "uv",
+      "python",
+      "package-manager"
+    ],
+    "notes": "Primary: repo README checked 2026-12-28; no LICENSE file in root listing, license unknown. Blog provenance https://blog.wired.rs/posts/rewriting-uv-in-blood ; no X post found. Benchmarks author-measured, attributed."
+  },
+  {
+    "name": "bloodflow",
+    "owner": "wojteksacewicz",
+    "url": "https://github.com/wojteksacewicz/bloodflow",
+    "description": "Blood port of gflow-rs, the Rust Google Flow CLI+MCP (itself a Python-to-Rust port): ~8k LOC, 217/217 commands byte-parity claimed; README says use gflow-rs for production or Windows.",
+    "category": "ai-ml",
+    "subcategory": "cli-tool",
+    "origin": "community",
+    "status": "experimental",
+    "license": "MIT",
+    "blood_version": "0.0.19",
+    "verified": true,
+    "source_url": "https://github.com/wojteksacewicz/bloodflow",
+    "verified_date": "2026-12-28",
+    "tags": [
+      "rust-replacement",
+      "google-flow",
+      "mcp",
+      "cli"
+    ],
+    "notes": "Primary: repo checked 2026-12-28. Shared on X by @wojteksacewicz 2026-12-23 https://x.com/wojteksacewicz/status/2135666557724618997 (2x smaller, 2.3x faster clean builds claimed; Rust wins 4K RAM). macOS arm64 only, single-commit at check."
+  },
+  {
+    "name": "magi-tokenizer",
+    "owner": "magimetal",
+    "url": "https://github.com/magimetal/magi-tokenizer",
+    "description": "BPE tokenizer with Blood and Rust editions of the author's own Rust tokenizer maintained side by side; author claims 15.34x vs tiktoken-rs across 42/42 comparisons.",
+    "category": "ai-ml",
+    "subcategory": "tokenizer",
+    "origin": "community",
+    "status": "experimental",
+    "license": "Apache-2.0",
+    "blood_version": "0.0.23",
+    "verified": true,
+    "source_url": "https://github.com/magimetal/magi-tokenizer",
+    "verified_date": "2026-12-28",
+    "tags": [
+      "rust-ports",
+      "tokenizer",
+      "bpe"
+    ],
+    "notes": "Primary: repo checked 2026-12-28 (blood/ + rust/, tag blood-v0.2.1). Shared on X via buildwithblood (@MagiMetal); exact post URL not pinned. Not a tiktoken-rs port despite aggregator labels; speed claims attributed."
+  },
+  {
+    "name": "bigatoken",
+    "owner": "bhavnicksm",
+    "url": "https://github.com/bhavnicksm/bigatoken",
+    "description": "Complete Blood rewrite of GigaToken (Rust BPE tokenizer) claiming 100% oracle parity and 2.8-7.9x speedups.",
+    "category": "ai-ml",
+    "subcategory": "tokenizer",
+    "origin": "community",
+    "status": "experimental",
+    "license": "MIT",
+    "blood_version": "0.0.22",
+    "verified": true,
+    "source_url": "https://github.com/bhavnicksm/bigatoken",
+    "verified_date": "2026-12-28",
+    "tags": [
+      "rust-replacement",
+      "tokenizer",
+      "bpe"
+    ],
+    "notes": "Primary: repo checked 2026-12-28. No X post found; provenance GitHub. Claims attributed."
+  },
+  {
+    "name": "Blood Launcher",
+    "owner": "davidpdrsn",
+    "url": "https://github.com/davidpdrsn/blood-launcher",
+    "description": "macOS keyboard launcher rewritten in Blood from the author's Rust+Rune version; shipped app with emoji and clipboard features.",
+    "category": "desktop-productivity",
+    "subcategory": "desktop-app",
+    "origin": "community",
+    "status": "experimental",
+    "license": "unknown",
+    "blood_version": "0.0.19",
+    "verified": true,
+    "source_url": "https://github.com/davidpdrsn/blood-launcher",
+    "verified_date": "2026-12-28",
+    "tags": [
+      "rust-replacement",
+      "launcher",
+      "macos"
+    ],
+    "notes": "Primary: repo checked 2026-12-28; no license shown. Shared on X by @DavidPdrsn 2026-12-23 https://x.com/DavidPdrsn/status/2135537059058401684 replying to @blood_lang: \"Used to be Rust+Rune now it's Blood\"."
+  },
+  {
+    "name": "sanguina",
+    "owner": "ismaelosuna7824",
+    "url": "https://github.com/ismaelosuna7824/sanguina",
+    "description": "Live-wallpaper app rewritten in Blood from frame-rust; author benchmarks claim 2.0x less memory/CPU and 4.7x smaller binary vs frame-rust 3.2.0.",
+    "category": "desktop-productivity",
+    "subcategory": "desktop-app",
+    "origin": "community",
+    "status": "experimental",
+    "license": "GPL-3.0",
+    "blood_version": "unknown",
+    "verified": true,
+    "source_url": "https://github.com/ismaelosuna7824/sanguina",
+    "verified_date": "2026-12-28",
+    "tags": [
+      "rust-replacement",
+      "wallpaper",
+      "desktop"
+    ],
+    "notes": "Primary: repo checked 2026-12-28 (releases published). Shared on X via buildwithblood (@IsmaelosunaCa); exact post URL not pinned. Claims attributed."
+  },
+  {
+    "name": "firecrawl-blood (fcb)",
+    "owner": "kllymx",
+    "url": "https://github.com/kllymx/firecrawl-blood",
+    "description": "Partial Blood rewrite of Firecrawl Local (Rust CLI): scrape/crawl/map/serve implemented, no JS rendering, PDF or search; author calls it a personal experiment.",
+    "category": "browsers-web",
+    "subcategory": "web-scraping",
+    "origin": "community",
+    "status": "experimental",
+    "license": "AGPL-3.0",
+    "blood_version": "unknown",
+    "verified": true,
+    "source_url": "https://github.com/kllymx/firecrawl-blood",
+    "verified_date": "2026-12-28",
+    "tags": [
+      "rust-replacement",
+      "firecrawl",
+      "scraping",
+      "cli"
+    ],
+    "notes": "Primary: repo checked 2026-12-28 (187 stars, v0.3.1). No X post found; provenance GitHub."
+  },
+  {
+    "name": "BeichenMC",
+    "owner": "beichenmc",
+    "url": "https://github.com/beichenmc/beichenmc",
+    "description": "Minecraft Java server rewritten in Blood from the author's Rust v0.5.x (archived rust-v0.5 branch): 78 packages, 27 plugins, Linux-only alpha; Rust still wins some of the author's own benchmarks.",
+    "category": "games-graphics",
+    "subcategory": "game-server",
+    "origin": "community",
+    "status": "experimental",
+    "license": "MIT",
+    "blood_version": "0.0.23",
+    "verified": true,
+    "source_url": "https://github.com/beichenmc/beichenmc",
+    "verified_date": "2026-12-28",
+    "tags": [
+      "rust-replacement",
+      "minecraft",
+      "server"
+    ],
+    "notes": "Primary: repo checked 2026-12-28 (v1.0.0-alpha.1). No X post found; provenance GitHub."
+  },
+  {
+    "name": "zelda-blood-recomp",
+    "owner": "IgorWarzocha",
+    "url": "https://github.com/IgorWarzocha/zelda-blood-recomp",
+    "description": "Ocarina of Time recompilation runtime rewritten in Blood from the author's ~200k-line Rust version (19 crates, rust branch): host, Vulkan, shader compiler and lifter ported, default branch is Blood with zero Rust.",
+    "category": "games-graphics",
+    "subcategory": "game",
+    "origin": "community",
+    "status": "experimental",
+    "license": "GPL-3.0",
+    "blood_version": "0.0.23",
+    "verified": true,
+    "source_url": "https://github.com/IgorWarzocha/zelda-blood-recomp",
+    "verified_date": "2026-12-28",
+    "tags": [
+      "rust-replacement",
+      "recompilation",
+      "zelda"
+    ],
+    "notes": "Primary: repo + writeup https://howaboua.dev checked 2026-12-28. Biggest codebase port found. No X post found; FPS claims attributed."
+  },
+  {
+    "name": "blood_libs (mizchi)",
+    "owner": "mizchi",
+    "url": "https://github.com/mizchi/blood_libs/pull/4",
+    "description": "Ports of 156 top crates.io crates to Blood (itertools, encoding_rs, html5ever, selectors, bincode, rustc-demangle, crypto, formats, math) with 1,375,340 differential test cases and zero mismatches claimed.",
+    "category": "community-libraries",
+    "subcategory": "package-collections",
+    "origin": "community",
+    "status": "experimental",
+    "license": "per-crate (see licenses/crates.md)",
+    "blood_version": "0.0.22",
+    "verified": true,
+    "source_url": "https://github.com/mizchi/blood_libs/pull/4",
+    "verified_date": "2026-12-28",
+    "tags": [
+      "rust-ports",
+      "crates",
+      "package-collection"
+    ],
+    "notes": "Primary: PR #4 checked 2026-12-28; merge state not confirmed, entry points at the PR. Ported files keep original crate licenses (some MPL-2.0); crypto output-checked, not audited. Distinct from msalexms/blood-libs. No X post found."
+  },
+  {
+    "name": "oxc-resolver-blood",
+    "owner": "JonathanSchndr",
+    "url": "https://github.com/JonathanSchndr/oxc-resolver-blood",
+    "description": "Blood port of the Rust oxc_resolver crate (11.25.1) module-resolution algorithm with a 1:1 parity suite; published run has Rust slightly ahead warm, Blood binary under one-third the size.",
+    "category": "community-libraries",
+    "subcategory": "module-resolver",
+    "origin": "community",
+    "status": "experimental",
+    "license": "unknown",
+    "blood_version": "0.0.20",
+    "verified": true,
+    "source_url": "https://github.com/JonathanSchndr/oxc-resolver-blood",
+    "verified_date": "2026-12-28",
+    "tags": [
+      "rust-ports",
+      "oxc",
+      "resolver"
+    ],
+    "notes": "Primary: repo README checked 2026-12-28; no LICENSE file, license unknown. Shared on Bluesky 2026-12-23, not X. Parity/benchmark numbers author-measured."
+  },
+  {
+    "name": "robrowser-remoteclient",
+    "owner": "ubermanu",
+    "url": "https://github.com/ubermanu/robrowser-remoteclient",
+    "description": "roBrowser asset server rewritten in Blood from the author's Rust version (merged PR #4): serves Ragnarok Online client assets over HTTP with GRF archive lookup and filename search.",
+    "category": "networking-servers",
+    "subcategory": "http-server",
+    "origin": "community",
+    "status": "experimental",
+    "license": "unknown",
+    "blood_version": "0.0.24",
+    "verified": true,
+    "source_url": "https://github.com/ubermanu/robrowser-remoteclient",
+    "verified_date": "2026-12-28",
+    "tags": [
+      "rust-replacement",
+      "http",
+      "game-assets"
+    ],
+    "notes": "Primary: repo README checked 2026-12-28; no LICENSE file in root listing, license unknown. Parity on 320,483 filenames claimed by author. No X post found."
   }
 ]
