@@ -1,0 +1,152 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    # Monthly link-rot check, 1st of each month at 07:00 UTC
+    - cron: "0 7 1 * *"
+  workflow_dispatch:
+
+jobs:
+  validate:
+    name: Validate JSON catalog
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate data/blood-lang.json
+        run: |
+          python - <<'EOF'
+          import json, re, sys
+          from collections import Counter
+          from pathlib import Path
+
+          data = json.loads(Path("data/blood-lang.json").read_text())
+          assert isinstance(data, list) and data, "blood-lang.json must be a non-empty list"
+
+          REQUIRED = {"name", "owner", "url", "description", "category", "subcategory",
+                      "origin", "status", "license", "blood_version", "verified",
+                      "source_url", "verified_date", "tags", "notes"}
+          CATEGORIES = {"official", "learning", "tooling", "browsers-web",
+                        "databases-storage", "ai-ml", "networking-servers",
+                        "systems-wasm", "games-graphics", "desktop-productivity",
+                        "security-crypto", "first-party", "community-libraries",
+                        "applications", "benchmarks", "media", "community", "prior-art"}
+          ORIGINS = {"official", "community", "third-party"}
+          STATUSES = {"active", "experimental", "maintenance", "archived", "unknown"}
+          SECTIONS = [
+              ("Official Resources", "official"),
+              ("Learning & Documentation", "learning"),
+              ("Editor & Developer Tooling", "tooling"),
+              ("Browsers & Web Engines", "browsers-web"),
+              ("Databases & Storage", "databases-storage"),
+              ("AI Inference & ML", "ai-ml"),
+              ("Networking & Servers", "networking-servers"),
+              ("Systems, OS, Embedded & WebAssembly", "systems-wasm"),
+              ("Games, Graphics & Media", "games-graphics"),
+              ("Desktop, Office & Productivity", "desktop-productivity"),
+              ("Security & Cryptography", "security-crypto"),
+              ("First-Party Packages (General)", "first-party"),
+              ("Community Libraries (General)", "community-libraries"),
+              ("Benchmarks & Performance Audits", "benchmarks"),
+              ("Articles, Videos & Coverage", "media"),
+              ("Community", "community"),
+              ("Prior-Art Awesome Lists", "prior-art"),
+          ]
+
+          names, seen_urls, errors = set(), {}, []
+          for i, e in enumerate(data):
+              if set(e) != REQUIRED:
+                  errors.append(f"[{i}] keys mismatch: extra={sorted(set(e)-REQUIRED)} missing={sorted(REQUIRED-set(e))}")
+              name = e.get("name", "")
+              if name.lower() in names:
+                  errors.append(f"[{i}] duplicate name: {name!r}")
+              names.add(name.lower())
+              for field in ("url", "source_url"):
+                  u = e.get(field) or ""
+                  if not u.startswith("https://"):
+                      errors.append(f"[{i}] {name!r}: {field} must be HTTPS: {u!r}")
+              if e.get("url") in seen_urls:
+                  errors.append(f"[{i}] {name!r}: URL already used by {seen_urls[e['url']]!r}: {e['url']}")
+              seen_urls[e.get("url")] = name
+              if e.get("category") not in CATEGORIES:
+                  errors.append(f"[{i}] {name!r}: bad category {e.get('category')!r}")
+              if e.get("origin") not in ORIGINS:
+                  errors.append(f"[{i}] {name!r}: bad origin {e.get('origin')!r}")
+              if e.get("status") not in STATUSES:
+                  errors.append(f"[{i}] {name!r}: bad status {e.get('status')!r}")
+              if not isinstance(e.get("verified"), bool):
+                  errors.append(f"[{i}] {name!r}: verified must be bool")
+              if not e.get("notes"):
+                  errors.append(f"[{i}] {name!r}: notes (provenance) required")
+              if not e.get("license"):
+                  errors.append(f"[{i}] {name!r}: license required (use 'unknown')")
+              if not e.get("blood_version"):
+                  errors.append(f"[{i}] {name!r}: blood_version required (use 'unknown')")
+              if e.get("verified"):
+                  if not re.match(r"^\d{4}-\d{2}-\d{2}$", e.get("verified_date") or ""):
+                      errors.append(f"[{i}] {name!r}: verified requires verified_date YYYY-MM-DD")
+              if not isinstance(e.get("tags"), list):
+                  errors.append(f"[{i}] {name!r}: tags must be a list")
+
+          readme = Path("README.md").read_text()
+          start = readme.index("## Official Resources")
+          end = readme.index("## Notable exclusions")
+          catalog = readme[start:end]
+
+          entry_names = {e["name"] for e in data}
+          for e in data:
+              if f"[{e['name']}](" not in catalog:
+                  errors.append(f"README catalog missing bullet for {e['name']!r}")
+          for m in re.finditer(r"^- \[([^\]]+)\]\(", catalog, re.M):
+              if m.group(1) not in entry_names:
+                  errors.append(f"README bullet has no JSON entry: {m.group(1)!r}")
+
+          cats = Counter(e["category"] for e in data)
+          for title, cat in SECTIONS:
+              if cats[cat] == 0:
+                  continue
+              if f"## {title}" not in readme:
+                  errors.append(f"README missing section header: {title!r}")
+              if f"({cats[cat]} entries)" not in readme:
+                  errors.append(f"README count mismatch for {title!r}: expected {cats[cat]}")
+
+          def slug(t):
+              t = re.sub(r"[^\w\s-]", "", t.lower().strip())
+              return re.sub(r"\s", "-", t)
+
+          toc = readme[readme.index("## Contents"):readme.index("## Official Resources")]
+          header_slugs = {slug(h) for h in re.findall(r"^## (.+)$", readme, re.M)}
+          for m in re.finditer(r"\(#[^)]+\)", toc):
+              anchor = m.group(0)[1:-1].lstrip("#")
+              if anchor not in header_slugs:
+                  errors.append(f"TOC anchor has no matching header: {m.group(0)}")
+
+          # Internal file links must exist
+          for m in re.finditer(r"\]\((?!https?://|#)([^)]+)\)", readme):
+              target = m.group(1).split("#")[0]
+              if target and not Path(target).exists():
+                  errors.append(f"README internal link missing file: {target}")
+
+          if errors:
+              print("\n".join(errors))
+              sys.exit(1)
+          print(f"OK: {len(data)} entries, {len(cats)} categories, "
+                f"{sum(1 for e in data if e['verified'])}/{len(data)} verified")
+          EOF
+
+  links:
+    name: Link check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: lycheeverse/lychee-action@v2
+        with:
+          args: --config .lychee.toml --verbose --no-progress './**/*.md'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
