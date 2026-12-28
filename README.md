@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Entries](https://img.shields.io/badge/entries-180-blue)](data/blood-lang.json)
+[![Entries](https://img.shields.io/badge/entries-197-blue)](data/blood-lang.json)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 A curated, provenance-checked list of the **Blood programming language** ecosystem: official resources, learning material, editor tooling, and flagship application domains — **browsers & web engines, databases & storage, AI inference & ML**, networking, systems/WASM, games/graphics, desktop, and security/crypto — plus benchmarks, coverage, community, and prior-art lists.
@@ -11,23 +11,24 @@ A curated, provenance-checked list of the **Blood programming language** ecosyst
 >
 > ⚠️ **Pre-alpha warning (Anomaly's own words):** "Blood is early pre-alpha and will change a lot, with no backward compatibility before 1.0. The ownership checker has known gaps. The cryptography and TLS are unaudited. Do not use them in production." SECURITY.md adds the checker "still accepts some unsafe programs," contracts "are not proofs," and Windows is experimental throughout 0.x. Everything below is days-to-weeks old; treat `active` as "actively developed," never "mature." See [docs/evaluating-blood.md](docs/evaluating-blood.md).
 >
-> **Methodology & honesty policy:** 180 entries (61 official · 108 community · 11 third-party), each checked against its primary repo/site on 2026-12-27 — **178/180 verified**; the 2 unverified entries carry a stated reason in the JSON. Machine-readable data with per-entry provenance, license, status, and stated/pinned Blood version lives in [`data/blood-lang.json`](data/blood-lang.json). Existing awesome-blood lists were used as discovery leads only; no text or selections were copied. Benchmark and performance claims are attributed to their authors, never presented as fact. Licenses are copied from actual LICENSE files/declarations (`unknown` where none exists — several official repos, e.g. Thorn, have no LICENSE file).
+> **Methodology & honesty policy:** 197 entries (63 official · 123 community · 11 third-party), each checked against its primary repo/site on 2026-12-27/28 — **196/197 verified**; the 1 unverified entry carries a stated reason in the JSON. Machine-readable data with per-entry provenance, license, status, and stated/pinned Blood version lives in [`data/blood-lang.json`](data/blood-lang.json). Existing awesome-blood lists were used as discovery leads only; no text or selections were copied. Benchmark and performance claims are attributed to their authors, never presented as fact. Licenses are copied from actual LICENSE files/declarations (`unknown` where none exists — several official repos, e.g. Thorn, have no LICENSE file).
 
 ## Contents
 
 - [Official Resources](#official-resources) — 7 entries
 - [Learning & Documentation](#learning--documentation) — 16 entries
-- [Editor & Developer Tooling](#editor--developer-tooling) — 30 entries
-- [Browsers & Web Engines](#browsers--web-engines) — 12 entries
+- [Editor & Developer Tooling](#editor--developer-tooling) — 34 entries
+- [Browsers & Web Engines](#browsers--web-engines) — 13 entries
 - [Databases & Storage](#databases--storage) — 16 entries
-- [AI Inference & ML](#ai-inference--ml) — 18 entries
-- [Networking & Servers](#networking--servers) — 10 entries
+- [AI Inference & ML](#ai-inference--ml) — 21 entries
+- [Networking & Servers](#networking--servers) — 11 entries
 - [Systems, OS, Embedded & WebAssembly](#systems-os-embedded--webassembly) — 10 entries
-- [Games, Graphics & Media](#games-graphics--media) — 15 entries
-- [Desktop, Office & Productivity](#desktop-office--productivity) — 6 entries
+- [Games, Graphics & Media](#games-graphics--media) — 17 entries
+- [Desktop, Office & Productivity](#desktop-office--productivity) — 8 entries
 - [Security & Cryptography](#security--cryptography) — 9 entries
-- [First-Party Packages (General)](#first-party-packages-general) — 2 entries
-- [Community Libraries (General)](#community-libraries-general) — 6 entries
+- [First-Party Packages (General)](#first-party-packages-general) — 4 entries
+- [Community Libraries (General)](#community-libraries-general) — 8 entries
+- [Rust to Blood Ports and Replacements](#rust-to-blood-ports-and-replacements) — index
 - [Benchmarks & Performance Audits](#benchmarks--performance-audits) — 6 entries
 - [Articles, Videos & Coverage](#articles-videos--coverage) — 5 entries
 - [Community](#community) — 4 entries
@@ -36,7 +37,7 @@ A curated, provenance-checked list of the **Blood programming language** ecosyst
 - [Related](#related)
 - [Contributing](#contributing)
 
-New here? Start with [docs/getting-started.md](docs/getting-started.md) (install, first program, editor setup), [docs/evaluating-blood.md](docs/evaluating-blood.md) (production-risk guidance), [docs/ecosystem-map.md](docs/ecosystem-map.md) (domain-by-domain map and gaps), [docs/versioning-and-compatibility.md](docs/versioning-and-compatibility.md) (0.0.x churn and version pins), the [glossary](docs/glossary.md), and [status-changes](docs/status-changes.md) (renames, stale links, license gotchas).
+New here? Start with [docs/getting-started.md](docs/getting-started.md) (install, first program, editor setup), [docs/evaluating-blood.md](docs/evaluating-blood.md) (production-risk guidance), [docs/ecosystem-map.md](docs/ecosystem-map.md) (domain-by-domain map and gaps), [docs/versioning-and-compatibility.md](docs/versioning-and-compatibility.md) (0.0.x churn and version pins), the [glossary](docs/glossary.md), [status-changes](docs/status-changes.md), and [rust-to-blood](docs/rust-to-blood.md) (Rust ports/replacements index) (renames, stale links, license gotchas).
 
 ## Official Resources
 
@@ -73,7 +74,7 @@ Official guides first, then community books, exercise courses, and hands-on tuto
 
 ## Editor & Developer Tooling
 
-Language servers, editor extensions, tree-sitter/TextMate grammars, formatters, package registries, CI actions, playgrounds, and compiler-adjacent tools. Gaps at verification time: no official formatter (`blood fmt` unimplemented; `bloodier` is community), the official LSP has no completion/rename/references yet, no official Docker image, and GitHub Linguist does not detect `.blood` yet (draft PR linguist#8427). (30 entries)
+Language servers, editor extensions, tree-sitter/TextMate grammars, formatters, package registries, CI actions, playgrounds, and compiler-adjacent tools. Gaps at verification time: no official formatter (`blood fmt` unimplemented; `bloodier` is community), the official LSP has no completion/rename/references yet, no official Docker image, and GitHub Linguist does not detect `.blood` yet (draft PR linguist#8427). (34 entries)
 
 - [Anomaly Homebrew tap](https://github.com/anomalyco/homebrew-tap) — Homebrew tap with formulae for blood and Blood-written tools (bgrep, bfd, bjq, bloodshot, casket, thorn and more). *(official · active · unknown · Blood blood formula pinned 0.0.19 at check)*
 - [Blood editor support](https://github.com/anomalyco/blood/blob/HEAD/editors/README.md) — Editor setup for VS Code/Cursor/Windsurf/VSCodium, Zed, Neovim and Sublime Text; blood lsp is the language server (errors, hover, definition, symbols, folding; no completion/rename/references yet). *(official · active · MIT)*
@@ -106,9 +107,13 @@ Language servers, editor extensions, tree-sitter/TextMate grammars, formatters, 
 - [setup-blood (acifani)](https://github.com/acifani/setup-blood) — GitHub Action that installs a pinned Blood release (from the workflow or the project's toolchain field), verifies checksums, caches fetched packages and annotates compiler/test failures; works on Linux, macOS and Windows runners. *(community · active · MIT · Blood 0.0.23)*
 - [TALOS](https://github.com/Neky777/talos) — Optimizing compiler for Blood on Apple silicon: LLVM IR transformations, profile-guided optimization, native executables and static libraries. *(community · experimental · Apache-2.0 · Blood 0.0.23)*
 
+- [blood-anything](https://github.com/vincentkoc/blood-anything) — Migration tool and agent skill that ports functions and small CLIs from Python, JS/TS, Ruby, Go, Rust, C and Bash to Blood, compiling the port and diffing behavior on the same inputs before switching callers. *(community · active · MIT · Blood 0.0.19 (README badge))*
+- [paint2blood](https://github.com/haalp/paint2blood) — Porting tool written in Blood that auto-ports Rust (regex, chrono, image, TheAlgorithms) plus Python/Go/TypeScript code, claiming 3,451 of 4,077 Rust functions ported. *(community · experimental · MIT · Blood 0.0.25)*
+- [kron](https://github.com/samuellawrentz/kron) — Cron scheduler with run history and alerts, rewritten in Blood from the author's Rust v0.6.2; Rust files removed, passes the old Rust CLI test suite (28/28 claimed), English-to-cron feature dropped. *(community · active · MIT · Blood 0.0.25)*
+- [uv-blood](https://github.com/wired-layer-co-labs/uv-blood) — From-scratch Blood rewrite of uv (Astral's Rust Python package/project manager): 37,839 LOC, full CLI parity surface claimed, 147/147 acceptance checks against uv 0.13.6 claimed, upstream still much faster on lock/install paths. *(community · experimental · unknown · Blood 0.0.20)*
 ## Browsers & Web Engines
 
-Flagship domain. Three from-scratch engines (Blood Browser, Hemoglobin, Vixen on blood-web), one hybrid using V8 for JavaScript (Cyclops), a standalone JS engine (ichor), and automation layers over upstream browsers (Bloodwright, Thirtyfour — explicitly not engines). **None of these has had a security audit**; authors say so themselves. Performance/conformance numbers in entry notes are author-reported, not re-run. (12 entries)
+Flagship domain. Three from-scratch engines (Blood Browser, Hemoglobin, Vixen on blood-web), one hybrid using V8 for JavaScript (Cyclops), a standalone JS engine (ichor), and automation layers over upstream browsers (Bloodwright, Thirtyfour — explicitly not engines). **None of these has had a security audit**; authors say so themselves. Performance/conformance numbers in entry notes are author-reported, not re-run. (13 entries)
 
 - [html](https://github.com/anomalyco/blood/tree/HEAD/pkg/html) — Entities and escaping. *(official · experimental · MIT · Blood tracks compiler release tag (blood pkg add))*
 - [Blood Browser](https://github.com/context-dot-dev/blood-browser) — Headless browser written from scratch in Blood for scraping and automation: its own HTML/CSS/layout/paint/JavaScript engines in one ~26 MB binary, returning HTML/Markdown/text/links/JSON/screenshots/PDFs, with CDP (Playwright/Puppeteer), WebDriver (Selenium), HTTP and built-in MCP interfaces. *(community · active · MIT · Blood 0.0.21)*
@@ -123,6 +128,7 @@ Flagship domain. Three from-scratch engines (Blood Browser, Hemoglobin, Vixen on
 - [Thirtyfour for Blood](https://github.com/stevepryde/thirtyfour-blood) — W3C WebDriver Classic, CDP and WebDriver BiDi client library and CLI for Blood (port of the Rust thirtyfour crate), with auto-managed browser drivers and a direct-Chrome CDP backend needing no chromedriver. *(community · experimental · MIT OR Apache-2.0 · Blood 0.0.25)*
 - [Vixen](https://github.com/adonm/vixen) — Minimal multi-process web browser written 100% in Blood on the blood-web packages: pure-Blood HTML5/CSS/layout/ES2025 VM/OpenType rasterizer/Wayland compositor, capability-gated tab processes, linking only libc/libm on Linux. *(community · experimental · Apache-2.0 · Blood 0.0.25)*
 
+- [firecrawl-blood (fcb)](https://github.com/kllymx/firecrawl-blood) — Partial Blood rewrite of Firecrawl Local (Rust CLI): scrape/crawl/map/serve implemented, no JS rendering, PDF or search; author calls it a personal experiment. *(community · experimental · AGPL-3.0)*
 ## Databases & Storage
 
 Flagship domain. Subcategories distinguish **engines** (bsqlite, kv, BloodDB, DuckBlood, sic), **clients** (pg, redis, mongo.blood), **interfaces** (sql), **layers** (Spatter, bloodbORM, blood-pgkit), **extensions** (pgood/Aorta), and **admin tools** (BloodQL). Official packages live in `anomalyco/blood` under `pkg/`, not separate repos. No credible standalone Blood-native database *server* was found — engines are embedded; networked servers are Postgres/Redis/Mongo accessed via clients. (16 entries)
@@ -146,7 +152,7 @@ Flagship domain. Subcategories distinguish **engines** (bsqlite, kv, BloodDB, Du
 
 ## AI Inference & ML
 
-Flagship domain. Three distinct projects share the name `llama.blood` (Heman10x-NGU, Traves-Theberge, elberacasa) — disambiguated by owner below; they are not forks of one another as far as their repos show. Demos/experiments (microGPT-Blood, BloodML) and loaders (official gguf) are labelled as such, distinct from full inference engines. All tok/s and speedup figures are author-reported under the conditions recorded in the JSON notes. (18 entries)
+Flagship domain. Three distinct projects share the name `llama.blood` (Heman10x-NGU, Traves-Theberge, elberacasa) — disambiguated by owner below; they are not forks of one another as far as their repos show. Demos/experiments (microGPT-Blood, BloodML) and loaders (official gguf) are labelled as such, distinct from full inference engines. All tok/s and speedup figures are author-reported under the conditions recorded in the JSON notes. (21 entries)
 
 - [gguf (official package)](https://github.com/anomalyco/blood/tree/HEAD/pkg/gguf) — Pure-Blood zero-copy GGUF v2/v3 header, metadata and tensor-table validator/reader with bounds/overflow-checked parsing and zero-allocation inspection. *(official · experimental · MIT)*
 - [grammar (official package)](https://github.com/anomalyco/blood/tree/HEAD/pkg/grammar) — Pure-Blood constrained-decoding engine for LLM output (JSON Schema, regex, EBNF, structural tags) with a C11 shared-library ABI for embedding in other runtimes. *(official · active · MIT)*
@@ -167,9 +173,12 @@ Flagship domain. Three distinct projects share the name `llama.blood` (Heman10x-
 - [qwen4-blood-spark](https://github.com/jayleaton/qwen4-blood-spark) — Native Blood + sm_121a CUDA inference engine for Qwen4-35B-A3B EXL3 with DFlash2 speculative decoding, targeting NVIDIA DGX Spark (GB10), with an OpenAI-compatible server. *(community · experimental · Apache-2.0 · Blood 0.0.19)*
 - [type-o](https://github.com/oorestisime/type-o) — Provider-agnostic AI-model client SDK with one interface over multiple LLM providers. *(community · experimental · MIT · Blood 0.0.22)*
 
+- [bloodflow](https://github.com/wojteksacewicz/bloodflow) — Blood port of gflow-rs, the Rust Google Flow CLI+MCP (itself a Python-to-Rust port): ~8k LOC, 217/217 commands byte-parity claimed; README says use gflow-rs for production or Windows. *(community · experimental · MIT · Blood 0.0.19)*
+- [magi-tokenizer](https://github.com/magimetal/magi-tokenizer) — BPE tokenizer with Blood and Rust editions of the author's own Rust tokenizer maintained side by side; author claims 15.34x vs tiktoken-rs across 42/42 comparisons. *(community · experimental · Apache-2.0 · Blood 0.0.23)*
+- [bigatoken](https://github.com/bhavnicksm/bigatoken) — Complete Blood rewrite of GigaToken (Rust BPE tokenizer) claiming 100% oracle parity and 2.8-7.9x speedups. *(community · experimental · MIT · Blood 0.0.22)*
 ## Networking & Servers
 
-Official HTTP/gRPC/MCP/QUIC packages, community web frameworks, and network applications. Anything terminating TLS with Blood's own stack inherits the unaudited-crypto warning — Anomaly recommends terminating TLS in front of Blood (Caddy/nginx/HAProxy/Cloudflare) or linking an audited native library. (10 entries)
+Official HTTP/gRPC/MCP/QUIC packages, community web frameworks, and network applications. Anything terminating TLS with Blood's own stack inherits the unaudited-crypto warning — Anomaly recommends terminating TLS in front of Blood (Caddy/nginx/HAProxy/Cloudflare) or linking an audited native library. (11 entries)
 
 - [grpc (official package)](https://github.com/anomalyco/blood/tree/HEAD/pkg/grpc) — gRPC clients and servers in Blood (streaming, metadata, deadlines, cancellation) over pkg/http and pkg/tls, with Protobuf code generation via pkg/proto.gen. *(official · active · MIT)*
 - [http (official package)](https://github.com/anomalyco/blood/tree/HEAD/pkg/http) — HTTP/1.1 and HTTP/2 clients and servers in Blood with routing, forms, cookies, HTML, SSE and WebSockets, plus @derive(http.Api) router/client generation; HTTP/3 available via pkg/http.h3 over QUIC. *(official · active · MIT)*
@@ -182,6 +191,7 @@ Official HTTP/gRPC/MCP/QUIC packages, community web frameworks, and network appl
 - [redweft](https://github.com/danjdewhurst/redweft) — Agent-first web framework whose routes can be inspected and exercised offline, then served as HTML/JSON with OpenAPI and MCP surfaces. *(community · experimental · MIT · Blood 0.0.25)*
 - [Vein](https://github.com/psnwd/vein) — HTTP framework for Blood built on pkg/http: direct routing with typed inputs/binding, validation, middleware, sessions, templates, streaming, SSE, WebSockets, TLS and HTTP/2. *(community · active · MIT · Blood 0.0.25)*
 
+- [robrowser-remoteclient](https://github.com/ubermanu/robrowser-remoteclient) — roBrowser asset server rewritten in Blood from the author's Rust version (merged PR #4): serves Ragnarok Online client assets over HTTP with GRF archive lookup and filename search. *(community · experimental · unknown · Blood 0.0.24)*
 ## Systems, OS, Embedded & WebAssembly
 
 The compiler and standard library, an OS experiment, a WASM runtime, embedded tooling, mobile frameworks, and language implementations written in Blood. (10 entries)
@@ -199,7 +209,7 @@ The compiler and standard library, an OS experiment, a WASM runtime, embedded to
 
 ## Games, Graphics & Media
 
-Official UI/audio/image/shader packages and Bloodshot film studio, plus community game engines, games, and renderers. (15 entries)
+Official UI/audio/image/shader packages and Bloodshot film studio, plus community game engines, games, and renderers. (17 entries)
 
 - [audio](https://github.com/anomalyco/blood/tree/HEAD/pkg/audio) — Sound synthesis, scores and ready-made effects (with audio.sfx). *(official · active · MIT · Blood tracks compiler release tag (blood pkg add))*
 - [Bloodshot](https://github.com/anomalyco/bloodshot) — Code-first film studio written in Blood by Anomaly: 3D modeling, path tracing, simulation/FX, 2D motion graphics, compositing, editing and sound mixing in one codebase, each film compiling to a single ~5 MB native binary with deterministic per-frame rendering. *(official · experimental · MIT · Blood 0.0.23)*
@@ -217,9 +227,11 @@ Official UI/audio/image/shader packages and Bloodshot film studio, plus communit
 - [Retina](https://github.com/BenGFly/retina) — GPU path tracer for animated films written in Blood, talking to Vulkan directly with hardware ray tracing; engine, scenes and animation are Blood code with no imported models or texture files in the showcase film. *(community · active · MIT)*
 - [Systole (game engine)](https://github.com/gensprite-org/systole) — Small 2D/3D game engine in Blood built for coding agents: JSON scenes, ordinary Blood game code, and command-driven run/check workflows; explicitly experimental and pinned to an exact Blood version. *(community · active · MIT · Blood 0.0.23)*
 
+- [BeichenMC](https://github.com/beichenmc/beichenmc) — Minecraft Java server rewritten in Blood from the author's Rust v0.5.x (archived rust-v0.5 branch): 78 packages, 27 plugins, Linux-only alpha; Rust still wins some of the author's own benchmarks. *(community · experimental · MIT · Blood 0.0.23)*
+- [zelda-blood-recomp](https://github.com/IgorWarzocha/zelda-blood-recomp) — Ocarina of Time recompilation runtime rewritten in Blood from the author's ~200k-line Rust version (19 crates, rust branch): host, Vulkan, shader compiler and lifter ported, default branch is Blood with zero Rust. *(community · experimental · GPL-3.0 · Blood 0.0.23)*
 ## Desktop, Office & Productivity
 
-The thinnest flagship domain at verification time: the official `ui` package and a handful of community desktop apps. No credible office/productivity suite written in Blood was found. (6 entries)
+The thinnest flagship domain at verification time: the official `ui` package and a handful of community desktop apps. No credible office/productivity suite written in Blood was found. (8 entries)
 
 - [pdf](https://github.com/anomalyco/blood/tree/HEAD/pkg/pdf) — Reads, splits and merges PDFs, and extracts raw text. *(official · active · MIT · Blood tracks compiler release tag (blood pkg add))*
 - [ui (official package)](https://github.com/anomalyco/blood/tree/HEAD/pkg/ui) — Native GPU-drawn desktop UI library in Blood: layout, text, controls, keyboard/screen-reader support and animation, with hosts for macOS/Linux/Windows plus iOS, Android and web (ui.app/ui.desktop/ui.android/ui.web). *(official · active · MIT)*
@@ -228,6 +240,8 @@ The thinnest flagship domain at verification time: the official `ui` package and
 - [Napkin Canvas](https://github.com/rassul-red/napkin-canvas) — Mac/Linux desktop app written in Blood that lays out an agent's HTML design files (slides, pages, app screens) on one live board and redraws them on save, rendering without a browser inside. *(community · active · MIT)*
 - [rook](https://github.com/raythurman2386/rook) — Starship-compatible cross-shell prompt written from scratch in pure Blood, with 112 modules, TOML config, presets and shell hooks. *(community · active · MIT · Blood 0.0.22)*
 
+- [Blood Launcher](https://github.com/davidpdrsn/blood-launcher) — macOS keyboard launcher rewritten in Blood from the author's Rust+Rune version; shipped app with emoji and clipboard features. *(community · experimental · unknown · Blood 0.0.19)*
+- [sanguina](https://github.com/ismaelosuna7824/sanguina) — Live-wallpaper app rewritten in Blood from frame-rust; author benchmarks claim 2.0x less memory/CPU and 4.7x smaller binary vs frame-rust 3.2.0. *(community · experimental · GPL-3.0)*
 ## Security & Cryptography
 
 ⚠️ **Unaudited.** Anomaly's own warning covers `std.crypto`, BLAKE3 in `std.hash`, and `pkg/bls|jwt|kzg|merkle|secp256k1|tls` (plus anything built on them): "early pre-alpha, and nobody independent has audited them… Do not use them in production." Community auth/scanner/firmware entries carry the same caveat; several authors say "not for real users" themselves. (9 entries)
@@ -244,14 +258,16 @@ The thinnest flagship domain at verification time: the official `ui` package and
 
 ## First-Party Packages (General)
 
-Anomaly's in-repo `pkg/` index (91 packages at verification time, fetched at the compiler's release tag — there is no central third-party registry) and general-purpose first-party packages not placed in a domain section above. Domain packages (bsqlite, gguf, http, tls, ui, …) appear in their flagship sections. (2 entries)
+Anomaly's in-repo `pkg/` index (91 packages at verification time, fetched at the compiler's release tag — there is no central third-party registry) and general-purpose first-party packages not placed in a domain section above. Domain packages (bsqlite, gguf, http, tls, ui, …) appear in their flagship sections. (4 entries)
 
 - [Blood first-party packages index (pkg/)](https://github.com/anomalyco/blood/tree/HEAD/pkg) — Index of Blood's own packages, fetched at the compiler's release tag via blood pkg add <name>; no central registry for third parties. *(official · active · MIT)*
 - [regex](https://github.com/anomalyco/blood/tree/HEAD/pkg/regex) — Regular expressions. *(official · active · MIT · Blood tracks compiler release tag (blood pkg add))*
 
+- [bgrep](https://github.com/anomalyco/blood/tree/HEAD/apps/bgrep) — Official Blood replacement for ripgrep (Rust): drop-in rg flags and output including --json, gitignore-aware walking, installable via Homebrew/Arch/releases. *(official · active · MIT · Blood tracks compiler release)*
+- [bfd](https://github.com/anomalyco/blood/tree/HEAD/apps/bfd) — Official Blood replacement for fd (Rust): fd-compatible file finder with a conformance suite and documented differences from upstream. *(official · active · MIT · Blood tracks compiler release)*
 ## Community Libraries (General)
 
-General-purpose community libraries and collections not placed in a domain section above. Domain libraries (web frameworks, DB clients, AI SDKs, …) appear in their flagship sections. The long tail is hundreds of tiny packages (`topic:blood-lang` passed 1,100 repos within five days of launch); this is a curated head, not a census. (6 entries)
+General-purpose community libraries and collections not placed in a domain section above. Domain libraries (web frameworks, DB clients, AI SDKs, …) appear in their flagship sections. The long tail is hundreds of tiny packages (`topic:blood-lang` passed 1,100 repos within five days of launch); this is a curated head, not a census. (8 entries)
 
 - [batatui](https://github.com/orhun/batatui) — Terminal UI library porting Ratatui's widget/layout model to Blood. *(community · experimental · MIT · Blood 0.0.19)*
 - [blood-aws](https://github.com/guizmaii-opensource/blood-aws) — Unofficial AWS SDK with a generated client per AWS service from Smithy models, layered on the AWS Common Runtime. *(community · experimental · Apache-2.0 · Blood 0.0.25)*
@@ -259,6 +275,47 @@ General-purpose community libraries and collections not placed in a domain secti
 - [blood-ports](https://github.com/Kyza/blood-ports) — Ports of pure-logic Rust crates (hashers, text, Unicode, codecs, formats, math) grouped into dependency-free Blood libraries. *(community · experimental · MIT OR Apache-2.0 · Blood 0.0.25)*
 - [discord.blood](https://github.com/infinitytmbots/discord.blood) — Discord bot library where commands are structs, so option mistakes are caught at compile time. *(community · experimental · MIT · Blood 0.0.25)*
 - [graphql.blood](https://github.com/cjanietz/graphql.blood) — Dependency-free GraphQL parser/validator for executable documents and SDL, with schema building from introspection JSON. *(community · experimental · MIT · Blood 0.0.25)*
+
+- [blood_libs (mizchi)](https://github.com/mizchi/blood_libs/pull/4) — Ports of 156 top crates.io crates to Blood (itertools, encoding_rs, html5ever, selectors, bincode, rustc-demangle, crypto, formats, math) with 1,375,340 differential test cases and zero mismatches claimed. *(community · experimental · per-crate (see licenses/crates.md) · Blood 0.0.22)*
+- [oxc-resolver-blood](https://github.com/JonathanSchndr/oxc-resolver-blood) — Blood port of the Rust oxc_resolver crate (11.25.1) module-resolution algorithm with a 1:1 parity suite; published run has Rust slightly ahead warm, Blood binary under one-third the size. *(community · experimental · unknown · Blood 0.0.20)*
+## Rust to Blood Ports and Replacements
+
+The launch-week genre: existing Rust apps, crates and codebases ported or rewritten in Blood, mostly shared on X. Every row names its provenance; rows found via GitHub/blogs instead of X say so. **All size/speed numbers are author claims, attributed, not endorsed** — and the honest pattern in several reports is that Rust build flags (`opt-level="z"`, fat LTO, `incremental=true`) discovered during the port captured most of the win, which the port-and-back case studies state themselves. Full detail, exclusions and coverage limits: [docs/rust-to-blood.md](docs/rust-to-blood.md).
+
+| Blood artifact | Rust original | Shared via | Notes |
+| --- | --- | --- | --- |
+| [Blood compiler](https://github.com/anomalyco/blood/tree/HEAD/compiler) | Blood's own initial Rust compiler | [X @kitlangton 2026-12-22](https://x.com/kitlangton/status/2135472602982600947) | "the initial rust version of the compiler ground to a halt… the best way to prove blood out was to self-host" |
+| [bgrep](https://github.com/anomalyco/blood/tree/HEAD/apps/bgrep) | ripgrep | Blood launch coverage | Official drop-in `rg` replacement; some flags unimplemented |
+| [bfd](https://github.com/anomalyco/blood/tree/HEAD/apps/bfd) | fd | Blood launch coverage | Official `fd`-compatible finder with conformance suite |
+| [bloodflow](https://github.com/wojteksacewicz/bloodflow) | gflow-rs (Google Flow CLI) | [X @wojteksacewicz 2026-12-23](https://x.com/wojteksacewicz/status/2135666557724618997) | 217/217 commands byte-parity claimed; use Rust original for production/Windows |
+| [Blood Launcher](https://github.com/davidpdrsn/blood-launcher) | Author's Rust+Rune launcher | [X @DavidPdrsn 2026-12-23](https://x.com/DavidPdrsn/status/2135537059058401684) | Shipped macOS app |
+| [sanguina](https://github.com/ismaelosuna7824/sanguina) | frame-rust wallpaper app | X via buildwithblood | 2.0× less mem/CPU, 4.7× smaller claimed |
+| [magi-tokenizer](https://github.com/magimetal/magi-tokenizer) | Author's Rust BPE tokenizer | X via buildwithblood | Both editions maintained; 15.34× vs tiktoken-rs claimed |
+| [Thirtyfour for Blood](https://github.com/stevepryde/thirtyfour-blood) | thirtyfour crate | GitHub | Same-author port, 100% pure Blood claimed |
+| [batatui](https://github.com/orhun/batatui) | Ratatui | [X @orhundev 2026-12-23](https://x.com/orhundev/status/2135745298819383689) | Port by Ratatui's maintainer |
+| [blood-ports](https://github.com/Kyza/blood-ports) | 46 pure-logic crates | GitHub | Hashers, text, unicode, codecs, formats, math |
+| [blood_libs (mizchi)](https://github.com/mizchi/blood_libs/pull/4) | 156 crates.io crates | GitHub PR | 1,375,340 differential cases, 0 mismatches claimed; merge state unconfirmed |
+| [oxc-resolver-blood](https://github.com/JonathanSchndr/oxc-resolver-blood) | oxc_resolver crate | Bluesky | Parity suite; Rust slightly ahead warm in published run |
+| [pgood (Aorta)](https://github.com/eeeebbbbrrrr/pgood) | pgrx (Postgres extensions) | [X @zombodb 2026-12-23](https://x.com/zombodb/status/2135530547174924355) | Blood's pgrx equivalent, early/experimental |
+| [kron](https://github.com/samuellawrentz/kron) | Author's Rust cron tool | Blog 2026-12-28 | Rust files removed; old Rust tests pass claimed |
+| [uv-blood](https://github.com/wired-layer-co-labs/uv-blood) | uv (Astral) | Blog 2026-12-23 | 37,839 LOC rewrite; upstream still far faster on lock/install |
+| [bigatoken](https://github.com/bhavnicksm/bigatoken) | GigaToken | GitHub | 100% oracle parity claimed |
+| [firecrawl-blood (fcb)](https://github.com/kllymx/firecrawl-blood) | Firecrawl Local CLI | GitHub | Partial: no JS rendering/PDF/search |
+| [BeichenMC](https://github.com/beichenmc/beichenmc) | Author's Rust Minecraft server | GitHub | Linux-only alpha; Rust wins some own benchmarks |
+| [zelda-blood-recomp](https://github.com/IgorWarzocha/zelda-blood-recomp) | ~200k-line Rust OoT recomp | Blog/GitHub | Biggest codebase port found; zero Rust on default branch |
+| [robrowser-remoteclient](https://github.com/ubermanu/robrowser-remoteclient) | Author's Rust asset server | GitHub | Merged port PR; filename parity claimed |
+| [blood-anything](https://github.com/vincentkoc/blood-anything) | — migration tool (incl. Rust) | [X @vincent_koc 2026-12-23](https://x.com/vincent_koc/status/2135678873220375004) | Ports functions/small CLIs, diffs behavior before switching |
+| [paint2blood](https://github.com/haalp/paint2blood) | — porting tool (incl. Rust) | X via buildwithblood | 3,451/4,077 Rust functions auto-ported claimed |
+
+Port-and-back and post-only case studies (no public Blood code; claims attributed, baselines often unoptimized Rust):
+
+| Case | Shared via | Claim |
+| --- | --- | --- |
+| land (Ataraxy Labs CI, ~67,000 LOC Rust) | [X @rs545837 2026-12-23](https://x.com/rs545837/status/2135626832636743782) | Ported, raced on same Mac, **went back to Rust**; two config lines did most of it; Blood slower on DB calls/queue throughput |
+| mu (LLM CLI) | [X @MameliFilippo 2026-12-22](https://x.com/MameliFilippo/status/2135517000004784316), [back to Rust 2026-12-26](https://x.com/MameliFilippo/status/2136782384594882737) | Ported in ~10 min, binary −32%; optimizations brought back to Rust, not switching; `opt-level="z"`+fat LTO alone matched the size |
+| Stillroom backend | [X roundup @prasad_pilla 2026-12-23](https://x.com/prasad_pilla/status/2135804702155759880) | 11× smaller binary, 3.5× lower startup memory claimed; Rust original public, no Blood repo found, original post not captured |
+| Internal DB client | [X @juanzuluaga 2026-12-23](https://x.com/juanzuluaga/status/2135749176822542598) | 78MB→8MB, ~25% faster, 5min→11s builds claimed; unnamed/internal, author questioned own setup |
+| Game engine (partial) | [X @julionavrr 2026-12-23](https://x.com/julionavrr/status/2135532094147432832) | Couple of systems moved, 1.4× faster, ~40% less RAM claimed; in-progress, post-only |
 
 ## Benchmarks & Performance Audits
 
@@ -275,7 +332,7 @@ Official benchmark suites plus independent audits. **Every number is attributed,
 
 Substantive launch-week coverage and hands-on reports. Thin SEO rewrites were excluded. Version pins matter: most pieces tested 0.0.19–0.0.22. (5 entries)
 
-- [BLOOD (Kit Langton launch video)](https://x.com/kitlangton/status/2135472602982600947) — Official launch post/video by Blood creator Kit Langton announcing the public release, presenting speed claims and demos. *(official · active · unknown · Blood 0.0.19 · ⚠ unverified)*
+- [BLOOD (Kit Langton launch video)](https://x.com/kitlangton/status/2135472602982600947) — Official launch post/video by Blood creator Kit Langton announcing the public release, presenting speed claims and demos. *(official · active · unknown · Blood 0.0.19)*
 - [A deep dive into the Blood programming language](https://flaviocopes.com/blood/) — Technical deep dive on memory safety without lifetimes, typed effects, built-in verification, WebAssembly size and pre-alpha limits. *(third-party · active · unknown)*
 - [Blood programming language: a first hands-on look](https://www.bitdoze.com/blood-programming-language/) — First hands-on look installing Blood, writing/testing programs, running native UI apps and building for the browser, with measured timings separated from others' claims. *(third-party · active · unknown · Blood 0.0.22)*
 - [Blood: The New Programming Language Built for Speed and Safety](https://jamesm.blog/news/blood-programming-language/) — Explainer and timeline of Blood's announcement/release, how ownership/effects/testing work with run examples, attributed speed table, early projects and Kit Langton interviews. *(third-party · active · unknown · Blood 0.0.22)*
