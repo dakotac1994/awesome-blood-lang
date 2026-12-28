@@ -1,0 +1,15 @@
+# lychee configuration for awesome-blood-lang
+# Excludes are regexes — domain-bare patterns cover www/subdomains.
+# Only domains observed to bot-block automated checks belong here;
+# genuinely broken links must be fixed or removed, never excluded.
+
+exclude = [
+  # x.com blocks automated checks (verified during research 2026-12-27);
+  # the two X entries are corroborated secondarily and flagged unverified.
+  'x\.com',
+]
+
+# Be lenient with transient failures but strict about real breakage
+max_retries = 2
+timeout = 20
+accept = [200, 201, 202, 203, 204, 206]
