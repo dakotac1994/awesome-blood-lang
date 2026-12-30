@@ -4331,5 +4331,28 @@
       "storage"
     ],
     "notes": "Primary: repo README/metadata checked 2026-12-30 (created 2026-12-29, 124 commits, 3 releases, image 0.10.0; MIT LICENSE). README warns pre-production, keep independent backups. Raft replicates objects and metadata per author. Launch video/music made with Bloodshot, source in /launch. Blood version not stated in README head."
+  },
+  {
+    "name": "Blooder",
+    "owner": "lucasmarujo",
+    "url": "https://github.com/lucasmarujo/blooder",
+    "description": "Light native Docker desktop app for Windows and Linux written in Blood (no Electron/webview): container/Compose/image/volume management, import from Docker Desktop, Podman support; containers run on Moby/containerd/runc, Blood is the app, engine bridge and CLI.",
+    "category": "desktop-productivity",
+    "subcategory": "container-desktop-app",
+    "origin": "community",
+    "status": "experimental",
+    "license": "proprietary",
+    "blood_version": "unknown",
+    "verified": true,
+    "source_url": "https://github.com/lucasmarujo/blooder",
+    "verified_date": "2026-12-30",
+    "tags": [
+      "docker",
+      "desktop",
+      "containers",
+      "windows",
+      "linux"
+    ],
+    "notes": "Primary: repo README/metadata checked 2026-12-30 (created 2026-12-28, 30 commits, 4 releases, 0.4.0). NON-OSI: free to install/use but not open source, no copy/redistribute/modify/sell per LICENSE. Author-measured 106 MB vs Docker Desktop 747 MB idle on one PC (method in repo); Linux 0.4.0 untested, Windows installer unsigned, still in testing."
   }
 ]
