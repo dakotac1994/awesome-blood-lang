@@ -4238,5 +4238,52 @@
       "game-assets"
     ],
     "notes": "Primary: repo README checked 2026-12-28; no LICENSE file in root listing, license unknown. Parity on 320,483 filenames claimed by author. No X post found."
+  },
+  {
+    "name": "smear",
+    "owner": "alecharmon",
+    "url": "https://github.com/alecharmon/smear",
+    "description": "FFmpeg-compatible audio/video CLI written in Blood for Linux and macOS: native stream-copy trims, audio extraction and thumbnails, with transparent fallback to an installed FFmpeg for commands it cannot handle itself; includes an ffprobe-compatible probe and a bundled agent skill.",
+    "category": "games-graphics",
+    "subcategory": "media-toolkit",
+    "origin": "community",
+    "status": "active",
+    "license": "MIT",
+    "blood_version": "0.0.25",
+    "verified": true,
+    "source_url": "https://github.com/alecharmon/smear",
+    "verified_date": "2026-12-30",
+    "tags": [
+      "ffmpeg",
+      "video",
+      "audio",
+      "cli",
+      "media"
+    ],
+    "notes": "Primary: repo README + v0.1.0 Linux release checked 2026-12-30; sha256-verified 13 MB binary smoke-tested sandboxed (trim/audio-extract/thumbnail native; libx264 encode and probe fell back to FFmpeg/ffprobe 9.1, native probe mimics ffprobe 6.1 output). Build-from-source states Blood 0.0.25."
+  },
+  {
+    "name": "blood-media",
+    "owner": "mweinbach",
+    "url": "https://github.com/mweinbach/blood-media",
+    "description": "Pure-Blood clean-room media toolkit aiming at FFmpeg's container/codec/HDR/spatial-audio stack as a CLI, library, C ABI and WebAssembly module, with an agent JSON job interface; early workspace scaffold with planned-vs-implemented format counts reported by its summary command.",
+    "category": "games-graphics",
+    "subcategory": "media-toolkit",
+    "origin": "community",
+    "status": "experimental",
+    "license": "unknown",
+    "blood_version": "0.0.23",
+    "verified": true,
+    "source_url": "https://github.com/mweinbach/blood-media",
+    "verified_date": "2026-12-30",
+    "tags": [
+      "ffmpeg",
+      "video",
+      "audio",
+      "hdr",
+      "media",
+      "wasm"
+    ],
+    "notes": "Primary: repo README/metadata checked 2026-12-30 (created 2026-12-23, 257 commits, no releases, no LICENSE file in root listing so license unknown). Status per README: early scaffold 0.1.0-dev prepared for agent-swarm implementation; codec/HDR coverage is roadmap, not verified implemented. Tested with Blood 0.0.23 per README."
   }
 ]
