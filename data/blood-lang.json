@@ -4285,5 +4285,51 @@
       "wasm"
     ],
     "notes": "Primary: repo README/metadata checked 2026-12-30 (created 2026-12-23, 257 commits, no releases, no LICENSE file in root listing so license unknown). Status per README: early scaffold 0.1.0-dev prepared for agent-swarm implementation; codec/HDR coverage is roadmap, not verified implemented. Tested with Blood 0.0.23 per README."
+  },
+  {
+    "name": "Vessel",
+    "owner": "SyedMuzamilM",
+    "url": "https://github.com/syedmuzamilm/vessel",
+    "description": "OCI container engine, multi-stage DAG builder, Compose orchestrator, terminal UI and native desktop app written 100% in Blood (2.2 MiB CLI, 2.1 MiB GUI); builds Dockerfile/Containerfile or its own Vesselfile with zstd layers, built-in squashing and cgroup limits, no daemon for builds.",
+    "category": "systems-wasm",
+    "subcategory": "container-engine",
+    "origin": "community",
+    "status": "experimental",
+    "license": "unknown",
+    "blood_version": "0.0.19",
+    "verified": true,
+    "source_url": "https://github.com/syedmuzamilm/vessel",
+    "verified_date": "2026-12-30",
+    "tags": [
+      "containers",
+      "docker",
+      "oci",
+      "compose",
+      "systems"
+    ],
+    "notes": "Primary: repo README/metadata checked 2026-12-30 (created 2026-12-29, 21 commits, 19 stars, no releases, no LICENSE file in root listing so license unknown; build requires Blood 0.0.19+). Author benchmarks vs Kiri Forge/Docker are macOS Apple Silicon, FROM-scratch COPY workloads without registry pulls or Linux RUN steps per README scope note; live Linux VM and docker.sock on roadmap."
+  },
+  {
+    "name": "Kooler",
+    "owner": "kool-dev",
+    "url": "https://github.com/kool-dev/kooler",
+    "description": "S3-compatible object storage server written in Blood for self-hosting: single-node or three-node Raft cluster with automatic failover, SQLite-backed metadata, built-in console, presigned URLs, per-bucket access keys and Prometheus/Grafana monitoring; Docker, Compose and Kubernetes/Helm deploys.",
+    "category": "databases-storage",
+    "subcategory": "object-storage-server",
+    "origin": "community",
+    "status": "experimental",
+    "license": "MIT",
+    "blood_version": "unknown",
+    "verified": true,
+    "source_url": "https://github.com/kool-dev/kooler",
+    "verified_date": "2026-12-30",
+    "tags": [
+      "s3",
+      "object-storage",
+      "raft",
+      "server",
+      "storage"
+    ],
+    "notes": "Primary: repo README/metadata checked 2026-12-30 (created 2026-12-29, 124 commits, 3 releases, image 0.10.0; MIT LICENSE). README warns pre-production, keep independent backups. Raft replicates objects and metadata per author. Launch video/music made with Bloodshot, source in /launch. Blood version not stated in README head."
   }
 ]
