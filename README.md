@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Entries](https://img.shields.io/badge/entries-201-blue)](data/blood-lang.json)
+[![Entries](https://img.shields.io/badge/entries-202-blue)](data/blood-lang.json)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 A curated, provenance-checked list of the **Blood programming language** ecosystem: official resources, learning material, editor tooling, and flagship application domains — **browsers & web engines, databases & storage, AI inference & ML**, networking, systems/WASM, games/graphics, desktop, and security/crypto — plus benchmarks, coverage, community, and prior-art lists.
@@ -11,7 +11,7 @@ A curated, provenance-checked list of the **Blood programming language** ecosyst
 >
 > ⚠️ **Pre-alpha warning (Anomaly's own words):** "Blood is early pre-alpha and will change a lot, with no backward compatibility before 1.0. The ownership checker has known gaps. The cryptography and TLS are unaudited. Do not use them in production." SECURITY.md adds the checker "still accepts some unsafe programs," contracts "are not proofs," and Windows is experimental throughout 0.x. Everything below is days-to-weeks old; treat `active` as "actively developed," never "mature." See [docs/evaluating-blood.md](docs/evaluating-blood.md).
 >
-> **Methodology & honesty policy:** 201 entries (63 official · 127 community · 11 third-party), each checked against its primary repo/site on 2026-12-27/28 — **200/201 verified**; the 1 unverified entry carries a stated reason in the JSON. Machine-readable data with per-entry provenance, license, status, and stated/pinned Blood version lives in [`data/blood-lang.json`](data/blood-lang.json). Existing awesome-blood lists were used as discovery leads only; no text or selections were copied. Benchmark and performance claims are attributed to their authors, never presented as fact. Licenses are copied from actual LICENSE files/declarations (`unknown` where none exists — several official repos, e.g. Thorn, have no LICENSE file).
+> **Methodology & honesty policy:** 202 entries (63 official · 128 community · 11 third-party), each checked against its primary repo/site on 2026-12-27/28 — **201/202 verified**; the 1 unverified entry carries a stated reason in the JSON. Machine-readable data with per-entry provenance, license, status, and stated/pinned Blood version lives in [`data/blood-lang.json`](data/blood-lang.json). Existing awesome-blood lists were used as discovery leads only; no text or selections were copied. Benchmark and performance claims are attributed to their authors, never presented as fact. Licenses are copied from actual LICENSE files/declarations (`unknown` where none exists — several official repos, e.g. Thorn, have no LICENSE file).
 
 ## Contents
 
@@ -24,7 +24,7 @@ A curated, provenance-checked list of the **Blood programming language** ecosyst
 - [Networking & Servers](#networking--servers) — 11 entries
 - [Systems, OS, Embedded & WebAssembly](#systems-os-embedded--webassembly) — 11 entries
 - [Games, Graphics & Media](#games-graphics--media) — 19 entries
-- [Desktop, Office & Productivity](#desktop-office--productivity) — 8 entries
+- [Desktop, Office & Productivity](#desktop-office--productivity) — 9 entries
 - [Security & Cryptography](#security--cryptography) — 9 entries
 - [First-Party Packages (General)](#first-party-packages-general) — 4 entries
 - [Community Libraries (General)](#community-libraries-general) — 8 entries
@@ -235,7 +235,7 @@ Official UI/audio/image/shader packages and Bloodshot film studio, plus communit
 - [zelda-blood-recomp](https://github.com/IgorWarzocha/zelda-blood-recomp) — Ocarina of Time recompilation runtime rewritten in Blood from the author's ~200k-line Rust version (19 crates, rust branch): host, Vulkan, shader compiler and lifter ported, default branch is Blood with zero Rust. *(community · experimental · GPL-3.0 · Blood 0.0.23)*
 ## Desktop, Office & Productivity
 
-The thinnest flagship domain at verification time: the official `ui` package and a handful of community desktop apps. No credible office/productivity suite written in Blood was found. (8 entries)
+The thinnest flagship domain at verification time: the official `ui` package and a handful of community desktop apps. No credible office/productivity suite written in Blood was found. (9 entries)
 
 - [pdf](https://github.com/anomalyco/blood/tree/HEAD/pkg/pdf) — Reads, splits and merges PDFs, and extracts raw text. *(official · active · MIT · Blood tracks compiler release tag (blood pkg add))*
 - [ui (official package)](https://github.com/anomalyco/blood/tree/HEAD/pkg/ui) — Native GPU-drawn desktop UI library in Blood: layout, text, controls, keyboard/screen-reader support and animation, with hosts for macOS/Linux/Windows plus iOS, Android and web (ui.app/ui.desktop/ui.android/ui.web). *(official · active · MIT)*
@@ -244,6 +244,7 @@ The thinnest flagship domain at verification time: the official `ui` package and
 - [Napkin Canvas](https://github.com/rassul-red/napkin-canvas) — Mac/Linux desktop app written in Blood that lays out an agent's HTML design files (slides, pages, app screens) on one live board and redraws them on save, rendering without a browser inside. *(community · active · MIT)*
 - [rook](https://github.com/raythurman2386/rook) — Starship-compatible cross-shell prompt written from scratch in pure Blood, with 112 modules, TOML config, presets and shell hooks. *(community · active · MIT · Blood 0.0.22)*
 
+- [Blooder](https://github.com/lucasmarujo/blooder) — Light native Docker desktop app for Windows and Linux written in Blood (no Electron/webview): containers/Compose/images/volumes, import from Docker Desktop, Podman support; containers run on Moby/containerd/runc. **Proprietary freeware, not open source** (free to use, no copy/modify/sell). *(community · experimental · proprietary)*
 - [Blood Launcher](https://github.com/davidpdrsn/blood-launcher) — macOS keyboard launcher rewritten in Blood from the author's Rust+Rune version; shipped app with emoji and clipboard features. *(community · experimental · unknown · Blood 0.0.19)*
 - [sanguina](https://github.com/ismaelosuna7824/sanguina) — Live-wallpaper app rewritten in Blood from frame-rust; author benchmarks claim 2.0x less memory/CPU and 4.7x smaller binary vs frame-rust 3.2.0. *(community · experimental · GPL-3.0)*
 ## Security & Cryptography
