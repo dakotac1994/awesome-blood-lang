@@ -4354,5 +4354,52 @@
       "linux"
     ],
     "notes": "Primary: repo README/metadata checked 2026-12-30 (created 2026-12-28, 30 commits, 4 releases, 0.4.0). NON-OSI: free to install/use but not open source, no copy/redistribute/modify/sell per LICENSE. Author-measured 106 MB vs Docker Desktop 747 MB idle on one PC (method in repo); Linux 0.4.0 untested, Windows installer unsigned, still in testing."
+  },
+  {
+    "name": "pdfblood",
+    "owner": "ohernandezdev",
+    "url": "https://github.com/ohernandezdev/pdfblood",
+    "description": "Read, edit and make PDFs from one small Blood binary: exact tables and clean Markdown extraction, HTML-to-PDF without a browser, merge/split/rotate, form filling from JSON, compression, AES-256 encrypt/decrypt and PII redaction; pip/npm/Homebrew installs and a bundled agent skill.",
+    "category": "desktop-productivity",
+    "subcategory": "pdf-toolkit",
+    "origin": "community",
+    "status": "active",
+    "license": "MIT",
+    "blood_version": "unknown",
+    "verified": true,
+    "source_url": "https://github.com/ohernandezdev/pdfblood",
+    "verified_date": "2026-12-30",
+    "tags": [
+      "pdf",
+      "markdown",
+      "tables",
+      "forms",
+      "cli",
+      "agents"
+    ],
+    "notes": "Primary: repo README/metadata checked 2026-12-30 (created 2026-12-27, 1,415 commits, 58 stars, 12 releases, MIT). Author benchmarks: 364 pages to Markdown 0.40s, table-exact 59% vs next 41%, 11 MB binary; baselines are Python/Java/Chromium tools. Not bloodpdf (HTML-to-PDF only, ilyasakin) or blood-pdf (luisfelipeluis49)."
+  },
+  {
+    "name": "torrential",
+    "owner": "nexxeln",
+    "url": "https://github.com/nexxeln/torrential",
+    "description": "Film/show finder and streaming torrent client rewritten in Blood (0.9.0, replacing libtorrent): watch while downloading on computer/phone/TV (DLNA), server/NAS/Docker modes, terminal UI and CLI with JSON output, Prowlarr/Jackett indexers and an agent skill; never seeds.",
+    "category": "networking-servers",
+    "subcategory": "torrent-client",
+    "origin": "community",
+    "status": "active",
+    "license": "MIT",
+    "blood_version": "0.0.26",
+    "verified": true,
+    "source_url": "https://github.com/nexxeln/torrential",
+    "verified_date": "2026-12-30",
+    "tags": [
+      "bittorrent",
+      "streaming",
+      "media",
+      "cli",
+      "tui"
+    ],
+    "notes": "Primary: repo README/metadata checked 2026-12-30 (created 2026-10-18 as Rust/libtorrent app, 1,209 commits, 198 stars, 22 releases, MIT; 0.9.0 rewrote engine in Blood on btorrent, build pins Blood 0.0.26). Author claims smaller/faster/more memory-efficient; lawful-source-first, never seeds."
   }
 ]
