@@ -23,7 +23,7 @@ A curated, provenance-checked list of the **Blood programming language** ecosyst
 - [AI Inference & ML](#ai-inference--ml) — 21 entries
 - [Networking & Servers](#networking--servers) — 11 entries
 - [Systems, OS, Embedded & WebAssembly](#systems-os-embedded--webassembly) — 10 entries
-- [Games, Graphics & Media](#games-graphics--media) — 17 entries
+- [Games, Graphics & Media](#games-graphics--media) — 19 entries
 - [Desktop, Office & Productivity](#desktop-office--productivity) — 8 entries
 - [Security & Cryptography](#security--cryptography) — 9 entries
 - [First-Party Packages (General)](#first-party-packages-general) — 4 entries
