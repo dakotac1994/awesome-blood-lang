@@ -2314,6 +2314,29 @@
     "notes": "Verified on primary repo 2026-12-27 (GitHub API + README/manifest/license files): 1 stars, last push 2026-12-27, not archived, not a fork; README mentions tests, mentions examples. README advises reverse-proxy TLS; tests/examples documented. Blood is pre-alpha; compatibility is as stated in blood_version only."
   },
   {
+    "name": "hemo",
+    "owner": "KartikLabhshetwar",
+    "url": "https://github.com/KartikLabhshetwar/hemo",
+    "description": "Self-hosted ngrok alternative: one binary is both the relay and the client, giving local HTTP, WebSocket, server-sent event and raw TCP services a public address, with a local page that shows and replays HTTP requests.",
+    "category": "networking-servers",
+    "subcategory": "tunnel",
+    "origin": "community",
+    "status": "experimental",
+    "license": "Apache-2.0",
+    "blood_version": "0.0.28",
+    "verified": true,
+    "source_url": "https://github.com/KartikLabhshetwar/hemo",
+    "verified_date": "2026-12-30",
+    "tags": [
+      "networking-servers",
+      "tunnel",
+      "reverse-proxy",
+      "self-hosted",
+      "ngrok-alternative"
+    ],
+    "notes": "Submitted by the author. Primary: repo README, LICENSE, package.blood (toolchain 0.0.28), v0.1.0 release page, docs site and CI logs checked 2026-12-30. Security: unaudited. Login is an HMAC-SHA256 challenge on a shared token, which is not sent over the network, but the link between client and relay is authenticated and NOT encrypted; HTTPS for visitors is left to a proxy such as Caddy. The handshake relies on Blood's unaudited std.crypto. Maturity: first release 2026-12-30, no real deployment on a public server tested yet. CI for v0.1.0 passed 45 Blood tests and 11 end-to-end checks on macOS arm64, Linux x64/arm64 and Windows x64; the Intel Mac build is compiled but has never been run. Author's own benchmark (hemo 0.1.0, one GitHub runner with 2 virtual CPUs, median of 5 runs, 64 connections): relay plus client use 3.2 MB of memory, against bore 4.2, chisel 47.3 and frp 55.5; bore serves more small requests per second, and frp and chisel encrypt their link while hemo and bore do not. Not independently reproduced."
+  },
+  {
     "name": "redweft",
     "owner": "danjdewhurst",
     "url": "https://github.com/danjdewhurst/redweft",
