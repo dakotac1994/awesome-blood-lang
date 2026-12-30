@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Entries](https://img.shields.io/badge/entries-199-blue)](data/blood-lang.json)
+[![Entries](https://img.shields.io/badge/entries-201-blue)](data/blood-lang.json)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 A curated, provenance-checked list of the **Blood programming language** ecosystem: official resources, learning material, editor tooling, and flagship application domains — **browsers & web engines, databases & storage, AI inference & ML**, networking, systems/WASM, games/graphics, desktop, and security/crypto — plus benchmarks, coverage, community, and prior-art lists.
@@ -11,7 +11,7 @@ A curated, provenance-checked list of the **Blood programming language** ecosyst
 >
 > ⚠️ **Pre-alpha warning (Anomaly's own words):** "Blood is early pre-alpha and will change a lot, with no backward compatibility before 1.0. The ownership checker has known gaps. The cryptography and TLS are unaudited. Do not use them in production." SECURITY.md adds the checker "still accepts some unsafe programs," contracts "are not proofs," and Windows is experimental throughout 0.x. Everything below is days-to-weeks old; treat `active` as "actively developed," never "mature." See [docs/evaluating-blood.md](docs/evaluating-blood.md).
 >
-> **Methodology & honesty policy:** 199 entries (63 official · 125 community · 11 third-party), each checked against its primary repo/site on 2026-12-27/28 — **198/199 verified**; the 1 unverified entry carries a stated reason in the JSON. Machine-readable data with per-entry provenance, license, status, and stated/pinned Blood version lives in [`data/blood-lang.json`](data/blood-lang.json). Existing awesome-blood lists were used as discovery leads only; no text or selections were copied. Benchmark and performance claims are attributed to their authors, never presented as fact. Licenses are copied from actual LICENSE files/declarations (`unknown` where none exists — several official repos, e.g. Thorn, have no LICENSE file).
+> **Methodology & honesty policy:** 201 entries (63 official · 127 community · 11 third-party), each checked against its primary repo/site on 2026-12-27/28 — **200/201 verified**; the 1 unverified entry carries a stated reason in the JSON. Machine-readable data with per-entry provenance, license, status, and stated/pinned Blood version lives in [`data/blood-lang.json`](data/blood-lang.json). Existing awesome-blood lists were used as discovery leads only; no text or selections were copied. Benchmark and performance claims are attributed to their authors, never presented as fact. Licenses are copied from actual LICENSE files/declarations (`unknown` where none exists — several official repos, e.g. Thorn, have no LICENSE file).
 
 ## Contents
 
@@ -19,10 +19,10 @@ A curated, provenance-checked list of the **Blood programming language** ecosyst
 - [Learning & Documentation](#learning--documentation) — 16 entries
 - [Editor & Developer Tooling](#editor--developer-tooling) — 34 entries
 - [Browsers & Web Engines](#browsers--web-engines) — 13 entries
-- [Databases & Storage](#databases--storage) — 16 entries
+- [Databases & Storage](#databases--storage) — 17 entries
 - [AI Inference & ML](#ai-inference--ml) — 21 entries
 - [Networking & Servers](#networking--servers) — 11 entries
-- [Systems, OS, Embedded & WebAssembly](#systems-os-embedded--webassembly) — 10 entries
+- [Systems, OS, Embedded & WebAssembly](#systems-os-embedded--webassembly) — 11 entries
 - [Games, Graphics & Media](#games-graphics--media) — 19 entries
 - [Desktop, Office & Productivity](#desktop-office--productivity) — 8 entries
 - [Security & Cryptography](#security--cryptography) — 9 entries
@@ -131,7 +131,7 @@ Flagship domain. Three from-scratch engines (Blood Browser, Hemoglobin, Vixen on
 - [firecrawl-blood (fcb)](https://github.com/kllymx/firecrawl-blood) — Partial Blood rewrite of Firecrawl Local (Rust CLI): scrape/crawl/map/serve implemented, no JS rendering, PDF or search; author calls it a personal experiment. *(community · experimental · AGPL-3.0)*
 ## Databases & Storage
 
-Flagship domain. Subcategories distinguish **engines** (bsqlite, kv, BloodDB, DuckBlood, sic), **clients** (pg, redis, mongo.blood), **interfaces** (sql), **layers** (Spatter, bloodbORM, blood-pgkit), **extensions** (pgood/Aorta), and **admin tools** (BloodQL). Official packages live in `anomalyco/blood` under `pkg/`, not separate repos. No credible standalone Blood-native database *server* was found — engines are embedded; networked servers are Postgres/Redis/Mongo accessed via clients. (16 entries)
+Flagship domain. Subcategories distinguish **engines** (bsqlite, kv, BloodDB, DuckBlood, sic), **clients** (pg, redis, mongo.blood), **interfaces** (sql), **layers** (Spatter, bloodbORM, blood-pgkit), **extensions** (pgood/Aorta), and **admin tools** (BloodQL). Official packages live in `anomalyco/blood` under `pkg/`, not separate repos. No credible standalone Blood-native database *server* was found — engines are embedded; networked database servers are Postgres/Redis/Mongo accessed via clients; Kooler (below) is a standalone Blood-native S3 object-storage server. (17 entries)
 
 - [arrow](https://github.com/anomalyco/blood/tree/HEAD/pkg/arrow) — Apache Arrow arrays, record batches, compute kernels and IPC files. *(official · experimental · MIT · Blood tracks compiler release tag (blood pkg add))*
 - [bsqlite (official package)](https://github.com/anomalyco/blood/tree/HEAD/pkg/bsqlite) — Pure-Blood SQLite 3 engine: reader, transaction engine and WAL writer that reads real databases and uncheckpointed WAL frames, runs SQL scripts, edits B-trees page by page and publishes via rollback journals or WAL; includes a CLI and C/Wasm bindings (bsqlite.cabi). *(official · active · MIT)*
@@ -145,6 +145,7 @@ Flagship domain. Subcategories distinguish **engines** (bsqlite, kv, BloodDB, Du
 - [BloodDB](https://github.com/0xkernveil/BloodDB) — Single-file embedded versioned database in Blood ('Git for local data and AI-agent memory'): branches, diffs, three-way merge, exact SIMD vector search, CLI and WebAssembly build. *(community · active · MIT · Blood 0.0.23)*
 - [BloodQL](https://github.com/UrosNikolic/bloodql) — Open-source desktop database GUI written in Blood for PostgreSQL, MySQL, SQL Server, SQLite and ClickHouse on macOS/Linux, with schema browsing, million-row grid scrolling, SQL dashboards and MCP agent access with approval before writes. *(community · active · MIT)*
 - [DuckBlood](https://github.com/adonm/duckblood) — Vectorized columnar SQL OLAP and geospatial engine written 100% in Blood in the style of DuckDB: SIMD execution, Parquet/CSV/JSON/Arrow, Iceberg/DuckLake, S3 object caching, BM25 full-text, C ABI and Go bindings, and an HTTP server speaking DuckDB Quack/Chargewire protocols. *(community · experimental · Apache-2.0 · Blood 0.0.25)*
+- [Kooler](https://github.com/kool-dev/kooler) — S3-compatible object storage server written in Blood for self-hosting: single-node or three-node Raft cluster with automatic failover, SQLite-backed metadata, built-in console, presigned URLs, per-bucket access keys and Prometheus/Grafana monitoring; Docker/Compose/Kubernetes deploys, pre-production warning in README. *(community · experimental · MIT)*
 - [mongo.blood](https://github.com/infinitytmbots/mongo.blood) — MongoDB driver for Blood: pooled client shared across tasks, BSON documents or direct struct decoding, tested against MongoDB 7.0 standalone and replica sets. *(community · experimental · MIT · Blood 0.0.25)*
 - [pgood (Aorta)](https://github.com/eeeebbbbrrrr/pgood) — Framework and dev environment for writing PostgreSQL extensions in Blood (project name Aorta, aiming to be Blood's pgrx): annotate Blood functions/types/triggers and it generates the extension SQL and bindings learned from Postgres's own source; supports Postgres 15-19. *(community · experimental · PostgreSQL)*
 - [sic](https://github.com/sickerine/sic) — Experimental search engine written from scratch in Blood aiming at Meilisearch API compatibility: full-text (BM25), vector and hybrid search in one engine. *(community · experimental · MIT)*
@@ -194,7 +195,7 @@ Official HTTP/gRPC/MCP/QUIC packages, community web frameworks, and network appl
 - [robrowser-remoteclient](https://github.com/ubermanu/robrowser-remoteclient) — roBrowser asset server rewritten in Blood from the author's Rust version (merged PR #4): serves Ragnarok Online client assets over HTTP with GRF archive lookup and filename search. *(community · experimental · unknown · Blood 0.0.24)*
 ## Systems, OS, Embedded & WebAssembly
 
-The compiler and standard library, an OS experiment, a WASM runtime, embedded tooling, mobile frameworks, and language implementations written in Blood. (10 entries)
+The compiler and standard library, an OS experiment, a WASM runtime, embedded tooling, mobile frameworks, language implementations written in Blood, and a container engine. (11 entries)
 
 - [Blood compiler (compiler/)](https://github.com/anomalyco/blood/tree/HEAD/compiler) — Self-hosting Blood compiler source inside the main repository. *(official · active · MIT)*
 - [Blood standard library (std/)](https://github.com/anomalyco/blood/tree/HEAD/std) — In-repo standard library: core types, collections, JSON, crypto, compress, tasks/concurrency, sys services, SIMD and more; browsable via blood guide std / blood map. *(official · active · MIT)*
@@ -206,6 +207,7 @@ The compiler and standard library, an OS experiment, a WASM runtime, embedded to
 - [Firefly](https://github.com/OneNoted/blood-firefly) — Headless 16-bit software computer with 4,096 words of RAM that you can step instruction by instruction, with its own assembler, small language, shell OS and pen plotter. *(community · active · unknown)*
 - [php-blood](https://github.com/artisan-build/php-blood) — Experiment reproducing PHP 8.5's value model and shared references in Blood's one-owner-per-value world, running a small subset of PHP. *(community · active · MIT · Blood 0.0.19)*
 - [Spruce](https://github.com/OneNoted/blood-spruce) — Small scripting language implemented in Blood with a bytecode compiler, stack machine, diagnostics and a time-travel debugger that steps backwards from a crash to its cause. *(community · active · unknown)*
+- [Vessel](https://github.com/syedmuzamilm/vessel) — OCI container engine, multi-stage DAG builder, Compose orchestrator, TUI and native desktop app written 100% in Blood (2.2 MiB CLI): builds Dockerfile/Containerfile or its own Vesselfile (zstd, squash, cgroup limits) with no build daemon; author speed claims are FROM-scratch COPY workloads, live VM/docker.sock on roadmap. *(community · experimental · unknown · Blood 0.0.19)*
 
 ## Games, Graphics & Media
 
