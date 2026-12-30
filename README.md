@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Entries](https://img.shields.io/badge/entries-202-blue)](data/blood-lang.json)
+[![Entries](https://img.shields.io/badge/entries-204-blue)](data/blood-lang.json)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 A curated, provenance-checked list of the **Blood programming language** ecosystem: official resources, learning material, editor tooling, and flagship application domains — **browsers & web engines, databases & storage, AI inference & ML**, networking, systems/WASM, games/graphics, desktop, and security/crypto — plus benchmarks, coverage, community, and prior-art lists.
@@ -11,7 +11,7 @@ A curated, provenance-checked list of the **Blood programming language** ecosyst
 >
 > ⚠️ **Pre-alpha warning (Anomaly's own words):** "Blood is early pre-alpha and will change a lot, with no backward compatibility before 1.0. The ownership checker has known gaps. The cryptography and TLS are unaudited. Do not use them in production." SECURITY.md adds the checker "still accepts some unsafe programs," contracts "are not proofs," and Windows is experimental throughout 0.x. Everything below is days-to-weeks old; treat `active` as "actively developed," never "mature." See [docs/evaluating-blood.md](docs/evaluating-blood.md).
 >
-> **Methodology & honesty policy:** 202 entries (63 official · 128 community · 11 third-party), each checked against its primary repo/site on 2026-12-27/28 — **201/202 verified**; the 1 unverified entry carries a stated reason in the JSON. Machine-readable data with per-entry provenance, license, status, and stated/pinned Blood version lives in [`data/blood-lang.json`](data/blood-lang.json). Existing awesome-blood lists were used as discovery leads only; no text or selections were copied. Benchmark and performance claims are attributed to their authors, never presented as fact. Licenses are copied from actual LICENSE files/declarations (`unknown` where none exists — several official repos, e.g. Thorn, have no LICENSE file).
+> **Methodology & honesty policy:** 204 entries (63 official · 130 community · 11 third-party), each checked against its primary repo/site on 2026-12-27/28 — **203/204 verified**; the 1 unverified entry carries a stated reason in the JSON. Machine-readable data with per-entry provenance, license, status, and stated/pinned Blood version lives in [`data/blood-lang.json`](data/blood-lang.json). Existing awesome-blood lists were used as discovery leads only; no text or selections were copied. Benchmark and performance claims are attributed to their authors, never presented as fact. Licenses are copied from actual LICENSE files/declarations (`unknown` where none exists — several official repos, e.g. Thorn, have no LICENSE file).
 
 ## Contents
 
@@ -21,10 +21,10 @@ A curated, provenance-checked list of the **Blood programming language** ecosyst
 - [Browsers & Web Engines](#browsers--web-engines) — 13 entries
 - [Databases & Storage](#databases--storage) — 17 entries
 - [AI Inference & ML](#ai-inference--ml) — 21 entries
-- [Networking & Servers](#networking--servers) — 11 entries
+- [Networking & Servers](#networking--servers) — 12 entries
 - [Systems, OS, Embedded & WebAssembly](#systems-os-embedded--webassembly) — 11 entries
 - [Games, Graphics & Media](#games-graphics--media) — 19 entries
-- [Desktop, Office & Productivity](#desktop-office--productivity) — 9 entries
+- [Desktop, Office & Productivity](#desktop-office--productivity) — 10 entries
 - [Security & Cryptography](#security--cryptography) — 9 entries
 - [First-Party Packages (General)](#first-party-packages-general) — 4 entries
 - [Community Libraries (General)](#community-libraries-general) — 8 entries
@@ -179,7 +179,7 @@ Flagship domain. Three distinct projects share the name `llama.blood` (Heman10x-
 - [bigatoken](https://github.com/bhavnicksm/bigatoken) — Complete Blood rewrite of GigaToken (Rust BPE tokenizer) claiming 100% oracle parity and 2.8-7.9x speedups. *(community · experimental · MIT · Blood 0.0.22)*
 ## Networking & Servers
 
-Official HTTP/gRPC/MCP/QUIC packages, community web frameworks, and network applications. Anything terminating TLS with Blood's own stack inherits the unaudited-crypto warning — Anomaly recommends terminating TLS in front of Blood (Caddy/nginx/HAProxy/Cloudflare) or linking an audited native library. (11 entries)
+Official HTTP/gRPC/MCP/QUIC packages, community web frameworks, and network applications. Anything terminating TLS with Blood's own stack inherits the unaudited-crypto warning — Anomaly recommends terminating TLS in front of Blood (Caddy/nginx/HAProxy/Cloudflare) or linking an audited native library. (12 entries)
 
 - [grpc (official package)](https://github.com/anomalyco/blood/tree/HEAD/pkg/grpc) — gRPC clients and servers in Blood (streaming, metadata, deadlines, cancellation) over pkg/http and pkg/tls, with Protobuf code generation via pkg/proto.gen. *(official · active · MIT)*
 - [http (official package)](https://github.com/anomalyco/blood/tree/HEAD/pkg/http) — HTTP/1.1 and HTTP/2 clients and servers in Blood with routing, forms, cookies, HTML, SSE and WebSockets, plus @derive(http.Api) router/client generation; HTTP/3 available via pkg/http.h3 over QUIC. *(official · active · MIT)*
@@ -190,6 +190,7 @@ Official HTTP/gRPC/MCP/QUIC packages, community web frameworks, and network appl
 - [btorrent](https://github.com/nexxeln/btorrent) — BitTorrent library modeled on libtorrent: TCP/uTP/WebRTC, v1/v2/hybrid torrents, magnet links, DHT, trackers, web seeds and I2P, with C and Python interfaces. *(community · experimental · MIT · Blood 0.0.19 (exactly; newer tried and failing))*
 - [bxum](https://github.com/ryuzcorp/bxum) — Axum-style routing, extractors and middleware built only on Blood's standard library, including its HTTP/1.1 server. *(community · experimental · MIT · Blood 0.0.25)*
 - [redweft](https://github.com/danjdewhurst/redweft) — Agent-first web framework whose routes can be inspected and exercised offline, then served as HTML/JSON with OpenAPI and MCP surfaces. *(community · experimental · MIT · Blood 0.0.25)*
+- [torrential](https://github.com/nexxeln/torrential) — Film/show finder and streaming torrent client rewritten in Blood (0.9.0, replacing libtorrent, on btorrent): watch while downloading on computer/phone/TV, server/Docker modes, TUI + JSON CLI, Prowlarr/Jackett indexers, agent skill; never seeds. *(community · active · MIT · Blood 0.0.26)*
 - [Vein](https://github.com/psnwd/vein) — HTTP framework for Blood built on pkg/http: direct routing with typed inputs/binding, validation, middleware, sessions, templates, streaming, SSE, WebSockets, TLS and HTTP/2. *(community · active · MIT · Blood 0.0.25)*
 
 - [robrowser-remoteclient](https://github.com/ubermanu/robrowser-remoteclient) — roBrowser asset server rewritten in Blood from the author's Rust version (merged PR #4): serves Ragnarok Online client assets over HTTP with GRF archive lookup and filename search. *(community · experimental · unknown · Blood 0.0.24)*
@@ -235,13 +236,14 @@ Official UI/audio/image/shader packages and Bloodshot film studio, plus communit
 - [zelda-blood-recomp](https://github.com/IgorWarzocha/zelda-blood-recomp) — Ocarina of Time recompilation runtime rewritten in Blood from the author's ~200k-line Rust version (19 crates, rust branch): host, Vulkan, shader compiler and lifter ported, default branch is Blood with zero Rust. *(community · experimental · GPL-3.0 · Blood 0.0.23)*
 ## Desktop, Office & Productivity
 
-The thinnest flagship domain at verification time: the official `ui` package and a handful of community desktop apps. No credible office/productivity suite written in Blood was found. (9 entries)
+The thinnest flagship domain at verification time: the official `ui` package and a handful of community desktop apps. No credible office/productivity suite written in Blood was found. (10 entries)
 
 - [pdf](https://github.com/anomalyco/blood/tree/HEAD/pkg/pdf) — Reads, splits and merges PDFs, and extracts raw text. *(official · active · MIT · Blood tracks compiler release tag (blood pkg add))*
 - [ui (official package)](https://github.com/anomalyco/blood/tree/HEAD/pkg/ui) — Native GPU-drawn desktop UI library in Blood: layout, text, controls, keyboard/screen-reader support and animation, with hosts for macOS/Linux/Windows plus iOS, Android and web (ui.app/ui.desktop/ui.android/ui.web). *(official · active · MIT)*
 - [Bloodstream](https://github.com/erik-kroon/bloodstream) — Native Mac streaming app written in Blood (find a film/show, press Play, watch while it downloads) in a 4.8 MB download with no browser inside and no account; Linux version in early form. *(community · active · MIT · Blood 0.0.25)*
 - [DiskPulse](https://github.com/ngutman/diskpulse) — macOS disk-usage analyzer whose core engine is Blood compiled to a native static library behind a SwiftUI/AppKit interface over Blood's C ABI; read-only by default and fully local. *(community · experimental · MIT · Blood 0.0.19)*
 - [Napkin Canvas](https://github.com/rassul-red/napkin-canvas) — Mac/Linux desktop app written in Blood that lays out an agent's HTML design files (slides, pages, app screens) on one live board and redraws them on save, rendering without a browser inside. *(community · active · MIT)*
+- [pdfblood](https://github.com/ohernandezdev/pdfblood) — Read, edit and make PDFs from one small Blood binary: exact tables/clean Markdown extraction, HTML-to-PDF without a browser, merge/split/forms/compress/AES-256/PII redaction, pip/npm/Homebrew installs and a bundled agent skill; author benchmarks vs Python/Java/Chromium baselines. *(community · active · MIT)*
 - [rook](https://github.com/raythurman2386/rook) — Starship-compatible cross-shell prompt written from scratch in pure Blood, with 112 modules, TOML config, presets and shell hooks. *(community · active · MIT · Blood 0.0.22)*
 
 - [Blooder](https://github.com/lucasmarujo/blooder) — Light native Docker desktop app for Windows and Linux written in Blood (no Electron/webview): containers/Compose/images/volumes, import from Docker Desktop, Podman support; containers run on Moby/containerd/runc. **Proprietary freeware, not open source** (free to use, no copy/modify/sell). *(community · experimental · proprietary)*
