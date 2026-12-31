@@ -1517,6 +1517,28 @@
     "notes": "Primary: anomalyco/blood pkg README + pkg index checked 2026-12-27; in-repo first-party package (blood pkg add), version tracks compiler releases, no separate pin stated. INTERFACE/abstraction, neither engine nor wire client itself; backends are bsqlite (engine) and pg (client)."
   },
   {
+    "name": "blood-mssql",
+    "owner": "culpritsql",
+    "url": "https://github.com/culpritsql/blood-mssql",
+    "description": "SQL Server client with a native TDS 8.0 codec, streaming queries, stored procedures and bulk copy.",
+    "category": "databases-storage",
+    "subcategory": "sql-server-client",
+    "origin": "community",
+    "status": "experimental",
+    "license": "MIT",
+    "blood_version": "0.0.28",
+    "verified": true,
+    "source_url": "https://github.com/culpritsql/blood-mssql",
+    "verified_date": "2026-12-31",
+    "tags": [
+      "sql-server",
+      "tds",
+      "client",
+      "driver"
+    ],
+    "notes": "Checked the repository README, MIT license, workspace and mssql/package.blood. The client uses Blood’s unaudited TLS library and requires TDS 8.0. The optional sql.Db provider needs a SQL Server dialect patch."
+  },
+  {
     "name": "blood-pgkit",
     "owner": "ericfode",
     "url": "https://github.com/ericfode/blood-pgkit",
