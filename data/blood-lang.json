@@ -4423,5 +4423,52 @@
       "tui"
     ],
     "notes": "Primary: repo README/metadata checked 2026-12-30 (created 2026-10-18 as Rust/libtorrent app, 1,209 commits, 198 stars, 22 releases, MIT; 0.9.0 rewrote engine in Blood on btorrent, build pins Blood 0.0.26). Author claims smaller/faster/more memory-efficient; lawful-source-first, never seeds."
+  },
+  {
+    "name": "bloodgate",
+    "owner": "Heman10x-NGU",
+    "url": "https://github.com/Heman10x-NGU/bloodgate",
+    "description": "LiteLLM-compatible LLM gateway in Blood as one 1.5 MB binary: reads a LiteLLM config, serves OpenAI/Anthropic APIs in front of providers, virtual keys with budgets/rate limits, retries/fallbacks/circuit breaker, spend metrics; compiler-enforced no filesystem/process/FFI access.",
+    "category": "ai-ml",
+    "subcategory": "llm-gateway",
+    "origin": "community",
+    "status": "experimental",
+    "license": "MIT",
+    "blood_version": "0.0.22",
+    "verified": true,
+    "source_url": "https://github.com/Heman10x-NGU/bloodgate",
+    "verified_date": "2026-12-31",
+    "tags": [
+      "llm",
+      "gateway",
+      "litellm",
+      "openai",
+      "anthropic",
+      "proxy"
+    ],
+    "notes": "Primary: repo README/metadata checked 2026-12-31 (created 2026-12-26, 1 commit, MIT, 0.1.0 experimental, macOS-measured only). Author bench vs LiteLLM 1.115.1 with mock provider: 79K RPS vs 197 Python; unaudited Blood TLS warning explicit, nginx proxy recommended for prod."
+  },
+  {
+    "name": "blood-fts",
+    "owner": "ygxio",
+    "url": "https://github.com/ygxio/blood-fts",
+    "description": "Local full-text search engine written in Blood: single-file mmap index with flat term dictionary/posting arrays, BM25 ranking, phrase/prefix/boolean queries, stemming, batch insert/replace/delete with crash recovery and compaction; benchmarked against SQLite FTS5.",
+    "category": "databases-storage",
+    "subcategory": "full-text-search-engine",
+    "origin": "community",
+    "status": "experimental",
+    "license": "MIT",
+    "blood_version": "0.0.25",
+    "verified": true,
+    "source_url": "https://github.com/ygxio/blood-fts",
+    "verified_date": "2026-12-31",
+    "tags": [
+      "full-text-search",
+      "fts",
+      "bm25",
+      "search",
+      "index"
+    ],
+    "notes": "Primary: repo README/metadata checked 2026-12-31 (created 2026-12-28, 4 commits, MIT, pre-release format may change/no migration). Author concedes speedup vs FTS5 is mostly design (flat arrays vs B-trees), not Blood alone."
   }
 ]
