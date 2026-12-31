@@ -4470,5 +4470,29 @@
       "index"
     ],
     "notes": "Primary: repo README/metadata checked 2026-12-31 (created 2026-12-28, 4 commits, MIT, pre-release format may change/no migration). Author concedes speedup vs FTS5 is mostly design (flat arrays vs B-trees), not Blood alone."
+  },
+  {
+    "name": "tinyasr.blood",
+    "owner": "mahimairaja",
+    "url": "https://github.com/mahimairaja/tinyasr.blood",
+    "description": "TinyASR speech-recognition model ported to Blood with hand-written Metal kernels for Apple Silicon: offline file transcription and live microphone mode with Silero VAD sentence cuts, no API key or per-minute bill; output matches original TinyASR within punctuation on author's test.",
+    "category": "ai-ml",
+    "subcategory": "speech-recognition",
+    "origin": "community",
+    "status": "active",
+    "license": "Apache-2.0",
+    "blood_version": "0.0.26",
+    "verified": true,
+    "source_url": "https://github.com/mahimairaja/tinyasr.blood",
+    "verified_date": "2026-12-31",
+    "tags": [
+      "asr",
+      "speech-to-text",
+      "transcription",
+      "metal",
+      "apple-silicon",
+      "offline"
+    ],
+    "notes": "Primary: repo README/metadata checked 2026-12-31 (created 2026-12-30, 31 commits, 1 release, Apache-2.0 incl. unchanged TinyASR model by dkaraush; Silero VAD MIT). Author bench M4 MacBook: 10 min audio ~3s cut-at-silences vs 3.9s TinyASR CPU 4 threads (190x realtime headline); English tested, ES/IT/PT model-supported; macOS 15+ Apple Silicon only, binary not notarized."
   }
 ]
