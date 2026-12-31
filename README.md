@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Entries](https://img.shields.io/badge/entries-206-blue)](data/blood-lang.json)
+[![Entries](https://img.shields.io/badge/entries-207-blue)](data/blood-lang.json)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 A curated, provenance-checked list of the **Blood programming language** ecosystem: official resources, learning material, editor tooling, and flagship application domains — **browsers & web engines, databases & storage, AI inference & ML**, networking, systems/WASM, games/graphics, desktop, and security/crypto — plus benchmarks, coverage, community, and prior-art lists.
@@ -11,7 +11,7 @@ A curated, provenance-checked list of the **Blood programming language** ecosyst
 >
 > ⚠️ **Pre-alpha warning (Anomaly's own words):** "Blood is early pre-alpha and will change a lot, with no backward compatibility before 1.0. The ownership checker has known gaps. The cryptography and TLS are unaudited. Do not use them in production." SECURITY.md adds the checker "still accepts some unsafe programs," contracts "are not proofs," and Windows is experimental throughout 0.x. Everything below is days-to-weeks old; treat `active` as "actively developed," never "mature." See [docs/evaluating-blood.md](docs/evaluating-blood.md).
 >
-> **Methodology & honesty policy:** 206 entries (63 official · 132 community · 11 third-party), each checked against its primary repo/site on 2026-12-27/28 — **205/206 verified**; the 1 unverified entry carries a stated reason in the JSON. Machine-readable data with per-entry provenance, license, status, and stated/pinned Blood version lives in [`data/blood-lang.json`](data/blood-lang.json). Existing awesome-blood lists were used as discovery leads only; no text or selections were copied. Benchmark and performance claims are attributed to their authors, never presented as fact. Licenses are copied from actual LICENSE files/declarations (`unknown` where none exists — several official repos, e.g. Thorn, have no LICENSE file).
+> **Methodology & honesty policy:** 207 entries (63 official · 133 community · 11 third-party), each checked against its primary repo/site on 2026-12-27/28 — **206/207 verified**; the 1 unverified entry carries a stated reason in the JSON. Machine-readable data with per-entry provenance, license, status, and stated/pinned Blood version lives in [`data/blood-lang.json`](data/blood-lang.json). Existing awesome-blood lists were used as discovery leads only; no text or selections were copied. Benchmark and performance claims are attributed to their authors, never presented as fact. Licenses are copied from actual LICENSE files/declarations (`unknown` where none exists — several official repos, e.g. Thorn, have no LICENSE file).
 
 ## Contents
 
@@ -20,7 +20,7 @@ A curated, provenance-checked list of the **Blood programming language** ecosyst
 - [Editor & Developer Tooling](#editor--developer-tooling) — 34 entries
 - [Browsers & Web Engines](#browsers--web-engines) — 13 entries
 - [Databases & Storage](#databases--storage) — 18 entries
-- [AI Inference & ML](#ai-inference--ml) — 22 entries
+- [AI Inference & ML](#ai-inference--ml) — 23 entries
 - [Networking & Servers](#networking--servers) — 12 entries
 - [Systems, OS, Embedded & WebAssembly](#systems-os-embedded--webassembly) — 11 entries
 - [Games, Graphics & Media](#games-graphics--media) — 19 entries
@@ -154,7 +154,7 @@ Flagship domain. Subcategories distinguish **engines** (bsqlite, kv, BloodDB, Du
 
 ## AI Inference & ML
 
-Flagship domain. Three distinct projects share the name `llama.blood` (Heman10x-NGU, Traves-Theberge, elberacasa) — disambiguated by owner below; they are not forks of one another as far as their repos show. Demos/experiments (microGPT-Blood, BloodML) and loaders (official gguf) are labelled as such, distinct from full inference engines. All tok/s and speedup figures are author-reported under the conditions recorded in the JSON notes. (22 entries)
+Flagship domain. Three distinct projects share the name `llama.blood` (Heman10x-NGU, Traves-Theberge, elberacasa) — disambiguated by owner below; they are not forks of one another as far as their repos show. Demos/experiments (microGPT-Blood, BloodML) and loaders (official gguf) are labelled as such, distinct from full inference engines. All tok/s and speedup figures are author-reported under the conditions recorded in the JSON notes. (23 entries)
 
 - [gguf (official package)](https://github.com/anomalyco/blood/tree/HEAD/pkg/gguf) — Pure-Blood zero-copy GGUF v2/v3 header, metadata and tensor-table validator/reader with bounds/overflow-checked parsing and zero-allocation inspection. *(official · experimental · MIT)*
 - [grammar (official package)](https://github.com/anomalyco/blood/tree/HEAD/pkg/grammar) — Pure-Blood constrained-decoding engine for LLM output (JSON Schema, regex, EBNF, structural tags) with a C11 shared-library ABI for embedding in other runtimes. *(official · active · MIT)*
@@ -174,6 +174,7 @@ Flagship domain. Three distinct projects share the name `llama.blood` (Heman10x-
 - [openrouter-blood-sdk](https://github.com/oieduardorabelo/openrouter-blood-sdk) — Unofficial OpenRouter SDK covering chat, streaming, embeddings, media generation, files, batches and account operations. *(community · experimental · Apache-2.0 · Blood 0.0.20)*
 - [phonema](https://github.com/tedin7/phonema) — Pure-Blood Whisper GGML speech-to-text inference engine (99+ languages, language detection, timestamps, translation) plus a mixed-precision sub-4-bit model shrinker; zero FFI, zero unsafe, zero host I/O in the core. *(community · experimental · MIT · Blood 0.0.23)*
 - [qwen4-blood-spark](https://github.com/jayleaton/qwen4-blood-spark) — Native Blood + sm_121a CUDA inference engine for Qwen4-35B-A3B EXL3 with DFlash2 speculative decoding, targeting NVIDIA DGX Spark (GB10), with an OpenAI-compatible server. *(community · experimental · Apache-2.0 · Blood 0.0.19)*
+- [tinyasr.blood](https://github.com/mahimairaja/tinyasr.blood) — TinyASR speech model ported to Blood with hand-written Metal kernels: offline + live-mic transcription on Apple Silicon with Silero VAD cuts, output matches original within punctuation; author bench 10 min audio in ~3s on M4, macOS-only, not notarized. *(community · active · Apache-2.0 · Blood 0.0.26)*
 - [type-o](https://github.com/oorestisime/type-o) — Provider-agnostic AI-model client SDK with one interface over multiple LLM providers. *(community · experimental · MIT · Blood 0.0.22)*
 
 - [bloodflow](https://github.com/wojteksacewicz/bloodflow) — Blood port of gflow-rs, the Rust Google Flow CLI+MCP (itself a Python-to-Rust port): ~8k LOC, 217/217 commands byte-parity claimed; README says use gflow-rs for production or Windows. *(community · experimental · MIT · Blood 0.0.19)*
