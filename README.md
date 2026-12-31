@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Entries](https://img.shields.io/badge/entries-211-blue)](data/blood-lang.json)
+[![Entries](https://img.shields.io/badge/entries-212-blue)](data/blood-lang.json)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 A curated, provenance-checked list of the **Blood programming language** ecosystem: official resources, learning material, editor tooling, and flagship application domains — **browsers & web engines, databases & storage, AI inference & ML**, networking, systems/WASM, games/graphics, desktop, and security/crypto — plus benchmarks, coverage, community, and prior-art lists.
@@ -11,7 +11,7 @@ A curated, provenance-checked list of the **Blood programming language** ecosyst
 >
 > ⚠️ **Pre-alpha warning (Anomaly's own words):** "Blood is early pre-alpha and will change a lot, with no backward compatibility before 1.0. The ownership checker has known gaps. The cryptography and TLS are unaudited. Do not use them in production." SECURITY.md adds the checker "still accepts some unsafe programs," contracts "are not proofs," and Windows is experimental throughout 0.x. Everything below is days-to-weeks old; treat `active` as "actively developed," never "mature." See [docs/evaluating-blood.md](docs/evaluating-blood.md).
 >
-> **Methodology & honesty policy:** 211 entries (63 official · 137 community · 11 third-party), each checked against its primary repo/site on 2026-12-27/28 (additions through 2026-12-31) — **210/211 verified**; the 1 unverified entry carries a stated reason in the JSON. Machine-readable data with per-entry provenance, license, status, and stated/pinned Blood version lives in [`data/blood-lang.json`](data/blood-lang.json). Existing awesome-blood lists were used as discovery leads only; no text or selections were copied. Benchmark and performance claims are attributed to their authors, never presented as fact. Licenses are copied from actual LICENSE files/declarations (`unknown` where none exists — several official repos, e.g. Thorn, have no LICENSE file).
+> **Methodology & honesty policy:** 212 entries (63 official · 138 community · 11 third-party), each checked against its primary repo/site on 2026-12-27/28 (additions through 2026-12-31) — **211/212 verified**; the 1 unverified entry carries a stated reason in the JSON. Machine-readable data with per-entry provenance, license, status, and stated/pinned Blood version lives in [`data/blood-lang.json`](data/blood-lang.json). Existing awesome-blood lists were used as discovery leads only; no text or selections were copied. Benchmark and performance claims are attributed to their authors, never presented as fact. Licenses are copied from actual LICENSE files/declarations (`unknown` where none exists — several official repos, e.g. Thorn, have no LICENSE file).
 
 ## Contents
 
@@ -24,7 +24,7 @@ A curated, provenance-checked list of the **Blood programming language** ecosyst
 - [Networking & Servers](#networking--servers) — 13 entries
 - [Systems, OS, Embedded & WebAssembly](#systems-os-embedded--webassembly) — 11 entries
 - [Games, Graphics & Media](#games-graphics--media) — 19 entries
-- [Desktop, Office & Productivity](#desktop-office--productivity) — 12 entries
+- [Desktop, Office & Productivity](#desktop-office--productivity) — 13 entries
 - [Security & Cryptography](#security--cryptography) — 9 entries
 - [First-Party Packages (General)](#first-party-packages-general) — 4 entries
 - [Community Libraries (General)](#community-libraries-general) — 8 entries
@@ -241,7 +241,7 @@ Official UI/audio/image/shader packages and Bloodshot film studio, plus communit
 - [zelda-blood-recomp](https://github.com/IgorWarzocha/zelda-blood-recomp) — Ocarina of Time recompilation runtime rewritten in Blood from the author's ~200k-line Rust version (19 crates, rust branch): host, Vulkan, shader compiler and lifter ported, default branch is Blood with zero Rust. *(community · experimental · GPL-3.0 · Blood 0.0.23)*
 ## Desktop, Office & Productivity
 
-The thinnest flagship domain at verification time: the official `ui` package and a handful of community desktop apps. No credible office/productivity suite written in Blood was found. (12 entries)
+The thinnest flagship domain at verification time: the official `ui` package and a handful of community desktop apps. No credible office/productivity suite written in Blood was found. (13 entries)
 
 - [pdf](https://github.com/anomalyco/blood/tree/HEAD/pkg/pdf) — Reads, splits and merges PDFs, and extracts raw text. *(official · active · MIT · Blood tracks compiler release tag (blood pkg add))*
 - [ui (official package)](https://github.com/anomalyco/blood/tree/HEAD/pkg/ui) — Native GPU-drawn desktop UI library in Blood: layout, text, controls, keyboard/screen-reader support and animation, with hosts for macOS/Linux/Windows plus iOS, Android and web (ui.app/ui.desktop/ui.android/ui.web). *(official · active · MIT)*
@@ -256,6 +256,7 @@ The thinnest flagship domain at verification time: the official `ui` package and
 - [sanguina](https://github.com/ismaelosuna7824/sanguina) — Live-wallpaper app rewritten in Blood from frame-rust; author benchmarks claim 2.0x less memory/CPU and 4.7x smaller binary vs frame-rust 3.2.0. *(community · experimental · GPL-3.0)*
 - [Bloodmail](https://github.com/DeepanshuMishraa/bloodmail) — Local-first native desktop mail and calendar client in Blood for Gmail, Outlook/Microsoft 365, Fastmail and custom IMAP/SMTP/DAV: bring-your-own OAuth, encrypted local indexes, opt-in AI/MCP agents, native AppKit/Win32/X11 hosts (bloodmail.dipxsy.app). No LICENSE file despite open-source launch claim. *(community · active · unknown)*
 - [Patch](https://github.com/smrdotgg/patch) — Fully native desktop GitHub client in Blood using only its own packages: code, issues, pull requests with diffs and Actions runs, signing in through the installed GitHub CLI (`gh auth login`), installers at patch.smr.gg. No LICENSE file. *(community · active · unknown · Blood 0.0.26)*
+- [Drip](https://github.com/kriai/drip) — Push-to-talk dictation app for macOS, written in Blood with a small Objective-C layer; speech recognition runs locally through the separate blood-stt program. *(community · experimental · MIT · Blood 0.0.28)*
 ## Security & Cryptography
 
 ⚠️ **Unaudited.** Anomaly's own warning covers `std.crypto`, BLAKE3 in `std.hash`, and `pkg/bls|jwt|kzg|merkle|secp256k1|tls` (plus anything built on them): "early pre-alpha, and nobody independent has audited them… Do not use them in production." Community auth/scanner/firmware entries carry the same caveat; several authors say "not for real users" themselves. (9 entries)

@@ -4548,6 +4548,28 @@
   "notes": "Primary: repo README/metadata checked 2026-12-31 (created 2026-12-29, 30 stars, pushed 2026-12-31; setup script pins Blood 0.0.26). No LICENSE file and GitHub license detection is null, so license=unknown. Auth is via the user's installed GitHub CLI token (multi-account aware, never writes gh config); local-first(ish) per author's X post https://x.com/smrdotgg/status/2138436932417859841. Same author: bdiff (listed), satchel file manager (not listed)."
  },
  {
+  "name": "Drip",
+  "owner": "kriai",
+  "url": "https://github.com/kriai/drip",
+  "description": "Push-to-talk dictation app for macOS, written in Blood with a small Objective-C layer; speech recognition runs locally through the separate blood-stt program.",
+  "category": "desktop-productivity",
+  "subcategory": "desktop-app",
+  "origin": "community",
+  "status": "experimental",
+  "license": "MIT",
+  "blood_version": "0.0.28",
+  "verified": true,
+  "source_url": "https://github.com/kriai/drip",
+  "verified_date": "2026-12-31",
+  "tags": [
+   "macos",
+   "dictation",
+   "speech-to-text",
+   "desktop-productivity"
+  ],
+  "notes": "Primary: repo README, LICENSE and package.lock (first-party packages pinned at tag v0.0.28). Submitted by the author."
+ },
+ {
   "name": "bdiff",
   "owner": "smrdotgg",
   "url": "https://github.com/smrdotgg/bdiff",
