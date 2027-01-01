@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Entries](https://img.shields.io/badge/entries-211-blue)](data/blood-lang.json)
+[![Entries](https://img.shields.io/badge/entries-212-blue)](data/blood-lang.json)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 A curated, provenance-checked list of the **Blood programming language** ecosystem: official resources, learning material, editor tooling, and flagship application domains — **browsers & web engines, databases & storage, AI inference & ML**, networking, systems/WASM, games/graphics, desktop, and security/crypto — plus benchmarks, coverage, community, and prior-art lists.
@@ -11,7 +11,7 @@ A curated, provenance-checked list of the **Blood programming language** ecosyst
 >
 > ⚠️ **Pre-alpha warning (Anomaly's own words):** "Blood is early pre-alpha and will change a lot, with no backward compatibility before 1.0. The ownership checker has known gaps. The cryptography and TLS are unaudited. Do not use them in production." SECURITY.md adds the checker "still accepts some unsafe programs," contracts "are not proofs," and Windows is experimental throughout 0.x. Everything below is days-to-weeks old; treat `active` as "actively developed," never "mature." See [docs/evaluating-blood.md](docs/evaluating-blood.md).
 >
-> **Methodology & honesty policy:** 211 entries (63 official · 137 community · 11 third-party), each checked against its primary repo/site on 2026-12-27/28 (additions through 2026-12-31) — **210/211 verified**; the 1 unverified entry carries a stated reason in the JSON. Machine-readable data with per-entry provenance, license, status, and stated/pinned Blood version lives in [`data/blood-lang.json`](data/blood-lang.json). Existing awesome-blood lists were used as discovery leads only; no text or selections were copied. Benchmark and performance claims are attributed to their authors, never presented as fact. Licenses are copied from actual LICENSE files/declarations (`unknown` where none exists — several official repos, e.g. Thorn, have no LICENSE file).
+> **Methodology & honesty policy:** 212 entries (63 official · 138 community · 11 third-party), each checked against its primary repo/site on 2026-12-27/28 (additions through 2027-01-02) — **211/212 verified**; the 1 unverified entry carries a stated reason in the JSON. Machine-readable data with per-entry provenance, license, status, and stated/pinned Blood version lives in [`data/blood-lang.json`](data/blood-lang.json). Existing awesome-blood lists were used as discovery leads only; no text or selections were copied. Benchmark and performance claims are attributed to their authors, never presented as fact. Licenses are copied from actual LICENSE files/declarations (`unknown` where none exists — several official repos, e.g. Thorn, have no LICENSE file).
 
 ## Contents
 
@@ -24,7 +24,7 @@ A curated, provenance-checked list of the **Blood programming language** ecosyst
 - [Networking & Servers](#networking--servers) — 13 entries
 - [Systems, OS, Embedded & WebAssembly](#systems-os-embedded--webassembly) — 11 entries
 - [Games, Graphics & Media](#games-graphics--media) — 19 entries
-- [Desktop, Office & Productivity](#desktop-office--productivity) — 12 entries
+- [Desktop, Office & Productivity](#desktop-office--productivity) — 13 entries
 - [Security & Cryptography](#security--cryptography) — 9 entries
 - [First-Party Packages (General)](#first-party-packages-general) — 4 entries
 - [Community Libraries (General)](#community-libraries-general) — 8 entries
@@ -241,11 +241,12 @@ Official UI/audio/image/shader packages and Bloodshot film studio, plus communit
 - [zelda-blood-recomp](https://github.com/IgorWarzocha/zelda-blood-recomp) — Ocarina of Time recompilation runtime rewritten in Blood from the author's ~200k-line Rust version (19 crates, rust branch): host, Vulkan, shader compiler and lifter ported, default branch is Blood with zero Rust. *(community · experimental · GPL-3.0 · Blood 0.0.23)*
 ## Desktop, Office & Productivity
 
-The thinnest flagship domain at verification time: the official `ui` package and a handful of community desktop apps. No credible office/productivity suite written in Blood was found. (12 entries)
+The thinnest flagship domain at verification time: the official `ui` package and a handful of community desktop apps. No credible office/productivity suite written in Blood was found. (13 entries)
 
 - [pdf](https://github.com/anomalyco/blood/tree/HEAD/pkg/pdf) — Reads, splits and merges PDFs, and extracts raw text. *(official · active · MIT · Blood tracks compiler release tag (blood pkg add))*
 - [ui (official package)](https://github.com/anomalyco/blood/tree/HEAD/pkg/ui) — Native GPU-drawn desktop UI library in Blood: layout, text, controls, keyboard/screen-reader support and animation, with hosts for macOS/Linux/Windows plus iOS, Android and web (ui.app/ui.desktop/ui.android/ui.web). *(official · active · MIT)*
 - [Bloodstream](https://github.com/erik-kroon/bloodstream) — Native Mac streaming app written in Blood (find a film/show, press Play, watch while it downloads) in a 4.8 MB download with no browser inside and no account; Linux version in early form. *(community · active · MIT · Blood 0.0.25)*
+- [Cadaver](https://github.com/Archee-Studio/cadaver) — Headless command-line program in Blood that reads, edits and converts DWG and DXF drawings and renders them to PNG, SVG and PDF; a port of the Rust library acadrust, released as a research preview for macOS and Linux. *(community · experimental · MPL-2.0 · Blood 0.0.30)*
 - [DiskPulse](https://github.com/ngutman/diskpulse) — macOS disk-usage analyzer whose core engine is Blood compiled to a native static library behind a SwiftUI/AppKit interface over Blood's C ABI; read-only by default and fully local. *(community · experimental · MIT · Blood 0.0.19)*
 - [Napkin Canvas](https://github.com/rassul-red/napkin-canvas) — Mac/Linux desktop app written in Blood that lays out an agent's HTML design files (slides, pages, app screens) on one live board and redraws them on save, rendering without a browser inside. *(community · active · MIT)*
 - [pdfblood](https://github.com/ohernandezdev/pdfblood) — Read, edit and make PDFs from one small Blood binary: exact tables/clean Markdown extraction, HTML-to-PDF without a browser, merge/split/forms/compress/AES-256/PII redaction, pip/npm/Homebrew installs and a bundled agent skill; author benchmarks vs Python/Java/Chromium baselines. *(community · active · MIT)*
