@@ -1088,6 +1088,69 @@
   "notes": "Primary: repo README/metadata checked 2026-12-27. Alternative/optimizing compiler backend for Blood itself, single-platform focus. Benchmark claims in repo are author's."
  },
  {
+  "name": "Blood Code",
+  "owner": "osblood",
+  "url": "https://github.com/osblood/blood_code",
+  "description": "Native IDE workbench and coding workspace server in Blood for repositories, files, diffs, jobs, and skills.",
+  "category": "tooling",
+  "subcategory": "ide-workbench",
+  "origin": "community",
+  "status": "active",
+  "license": "Apache-2.0",
+  "blood_version": "0.0.29",
+  "verified": true,
+  "source_url": "https://github.com/osblood/blood_code",
+  "verified_date": "2027-01-01",
+  "tags": [
+   "tooling",
+   "ide",
+   "workbench"
+  ],
+  "notes": "Provenance: checked osblood/blood_code workspace.blood (toolchain 0.0.29) and LICENSE (Apache-2.0) on 2027-01-01."
+ },
+ {
+  "name": "Blood Doc Generator",
+  "owner": "osblood",
+  "url": "https://github.com/osblood/blood_doc_generator",
+  "description": "Pure-Blood technical documentation compiler and native book reader generating PDF, ebook, HTML, and Markdown books from .collection_docs folders.",
+  "category": "tooling",
+  "subcategory": "doc-generator",
+  "origin": "community",
+  "status": "active",
+  "license": "Apache-2.0",
+  "blood_version": "0.0.29",
+  "verified": true,
+  "source_url": "https://github.com/osblood/blood_doc_generator",
+  "verified_date": "2027-01-01",
+  "tags": [
+   "tooling",
+   "documentation",
+   "pdf"
+  ],
+  "notes": "Provenance: checked osblood/blood_doc_generator workspace.blood (toolchain 0.0.29) and LICENSE (Apache-2.0) on 2027-01-01."
+ },
+ {
+  "name": "Blood Foundry",
+  "owner": "osblood",
+  "url": "https://github.com/osblood/blood_foundry",
+  "description": "Local SQLite-backed code repository host, issue tracker, and sync server with native UI in Blood.",
+  "category": "tooling",
+  "subcategory": "git-forge",
+  "origin": "community",
+  "status": "active",
+  "license": "Apache-2.0",
+  "blood_version": "0.0.29",
+  "verified": true,
+  "source_url": "https://github.com/osblood/blood_foundry",
+  "verified_date": "2027-01-01",
+  "tags": [
+   "tooling",
+   "git",
+   "forge"
+  ],
+  "notes": "Provenance: checked osblood/blood_foundry workspace.blood (toolchain 0.0.29) and LICENSE (Apache-2.0) on 2027-01-01."
+ },
+ {
   "name": "html",
   "owner": "anomalyco",
   "url": "https://github.com/anomalyco/blood/tree/HEAD/pkg/html",
@@ -1724,6 +1787,48 @@
   "notes": "Primary: repo README/metadata checked 2026-12-27. Query-builder layer over official sql interface; not an engine or wire client. Blood version not stated in README."
  },
  {
+  "name": "Blood DB",
+  "owner": "osblood",
+  "url": "https://github.com/osblood/blood_db",
+  "description": "Encrypted keys, streams, graphs, ontologies, and vectors database service written in Blood.",
+  "category": "databases-storage",
+  "subcategory": "embedded-engine",
+  "origin": "community",
+  "status": "active",
+  "license": "Apache-2.0",
+  "blood_version": "0.0.29",
+  "verified": true,
+  "source_url": "https://github.com/osblood/blood_db",
+  "verified_date": "2027-01-01",
+  "tags": [
+   "databases-storage",
+   "vector",
+   "graph"
+  ],
+  "notes": "Provenance: checked osblood/blood_db workspace.blood (toolchain 0.0.29) and LICENSE (Apache-2.0) on 2027-01-01. Encryption uses Blood crypto; unaudited."
+ },
+ {
+  "name": "Blood Indexer",
+  "owner": "osblood",
+  "url": "https://github.com/osblood/blood_indexer",
+  "description": "Full-text search indexing engine and RPC service written in Blood.",
+  "category": "databases-storage",
+  "subcategory": "search-engine",
+  "origin": "community",
+  "status": "active",
+  "license": "Apache-2.0",
+  "blood_version": "0.0.29",
+  "verified": true,
+  "source_url": "https://github.com/osblood/blood_indexer",
+  "verified_date": "2027-01-01",
+  "tags": [
+   "databases-storage",
+   "search",
+   "index"
+  ],
+  "notes": "Provenance: checked osblood/blood_indexer workspace.blood (toolchain 0.0.29) and LICENSE (Apache-2.0) on 2027-01-01."
+ },
+ {
   "name": "gguf (official package)",
   "owner": "anomalyco",
   "url": "https://github.com/anomalyco/blood/tree/HEAD/pkg/gguf",
@@ -2134,6 +2239,49 @@
    "client"
   ],
   "notes": "Verified on primary repo 2026-12-27 (GitHub API + README/manifest/license files): 4 stars, last push 2026-12-24, not archived, not a fork; README mentions tests, mentions examples. Client SDK, not inference; workspace with examples. Blood is pre-alpha; compatibility is as stated in blood_version only."
+ },
+ {
+  "name": "Blood Embedder",
+  "owner": "osblood",
+  "url": "https://github.com/osblood/blood_embedder",
+  "description": "Local text embeddings, reranking, entity extraction, and semantic clustering inference service in Blood.",
+  "category": "ai-ml",
+  "subcategory": "inference-engine",
+  "origin": "community",
+  "status": "active",
+  "license": "Apache-2.0",
+  "blood_version": "0.0.29",
+  "verified": true,
+  "source_url": "https://github.com/osblood/blood_embedder",
+  "verified_date": "2027-01-01",
+  "tags": [
+   "ai-ml",
+   "embeddings",
+   "rerank"
+  ],
+  "notes": "Provenance: checked osblood/blood_embedder workspace.blood (toolchain 0.0.29) and LICENSE (Apache-2.0) on 2027-01-01."
+ },
+ {
+  "name": "Blood Voice",
+  "owner": "osblood",
+  "url": "https://github.com/osblood/blood_voice",
+  "description": "Pure-Blood offline speech-to-text (hvoice, tinyasr + Silero VAD) and offline text-to-speech (htts, Gradium Phonon 31M Q8_0) inference engine on CPU.",
+  "category": "ai-ml",
+  "subcategory": "inference-engine",
+  "origin": "community",
+  "status": "active",
+  "license": "Apache-2.0",
+  "blood_version": "0.0.29",
+  "verified": true,
+  "source_url": "https://github.com/osblood/blood_voice",
+  "verified_date": "2027-01-01",
+  "tags": [
+   "ai-ml",
+   "speech",
+   "stt",
+   "tts"
+  ],
+  "notes": "Provenance: checked osblood/blood_voice workspace.blood (toolchain 0.0.29) and LICENSE (Apache-2.0) on 2027-01-01."
  },
  {
   "name": "grpc (official package)",
@@ -2910,6 +3058,132 @@
   "notes": "Primary: repo README."
  },
  {
+  "name": "Blood CAD",
+  "owner": "osblood",
+  "url": "https://github.com/osblood/blood_cad",
+  "description": "Parametric 2D sketching and 3D solid modeling CAD studio written in Blood.",
+  "category": "games-graphics",
+  "subcategory": "cad-3d",
+  "origin": "community",
+  "status": "active",
+  "license": "Apache-2.0",
+  "blood_version": "0.0.29",
+  "verified": true,
+  "source_url": "https://github.com/osblood/blood_cad",
+  "verified_date": "2027-01-01",
+  "tags": [
+   "games-graphics",
+   "cad",
+   "3d"
+  ],
+  "notes": "Provenance: checked osblood/blood_cad workspace.blood (toolchain 0.0.29) and LICENSE (Apache-2.0) on 2027-01-01."
+ },
+ {
+  "name": "Blood Film",
+  "owner": "osblood",
+  "url": "https://github.com/osblood/blood_film",
+  "description": "Non-linear video editor in Blood with timeline, color grading, and audio mixing.",
+  "category": "games-graphics",
+  "subcategory": "video-editor",
+  "origin": "community",
+  "status": "active",
+  "license": "Apache-2.0",
+  "blood_version": "0.0.29",
+  "verified": true,
+  "source_url": "https://github.com/osblood/blood_film",
+  "verified_date": "2027-01-01",
+  "tags": [
+   "games-graphics",
+   "video",
+   "nle"
+  ],
+  "notes": "Provenance: checked osblood/blood_film workspace.blood (toolchain 0.0.29) and LICENSE (Apache-2.0) on 2027-01-01."
+ },
+ {
+  "name": "Blood Music",
+  "owner": "osblood",
+  "url": "https://github.com/osblood/blood_music",
+  "description": "Local-first music creation studio, ABC score editor, and multi-stem mixer written in Blood.",
+  "category": "games-graphics",
+  "subcategory": "audio-music",
+  "origin": "community",
+  "status": "active",
+  "license": "Apache-2.0",
+  "blood_version": "0.0.29",
+  "verified": true,
+  "source_url": "https://github.com/osblood/blood_music",
+  "verified_date": "2027-01-01",
+  "tags": [
+   "games-graphics",
+   "music",
+   "audio"
+  ],
+  "notes": "Provenance: checked osblood/blood_music workspace.blood (toolchain 0.0.29) and LICENSE (Apache-2.0) on 2027-01-01."
+ },
+ {
+  "name": "Blood Photo",
+  "owner": "osblood",
+  "url": "https://github.com/osblood/blood_photo",
+  "description": "Native non-destructive raster photo editor and imaging service written in Blood with GPU preview rendering.",
+  "category": "games-graphics",
+  "subcategory": "image-editor",
+  "origin": "community",
+  "status": "active",
+  "license": "Apache-2.0",
+  "blood_version": "0.0.29",
+  "verified": true,
+  "source_url": "https://github.com/osblood/blood_photo",
+  "verified_date": "2027-01-01",
+  "tags": [
+   "games-graphics",
+   "photo",
+   "raster"
+  ],
+  "notes": "Provenance: checked osblood/blood_photo workspace.blood (toolchain 0.0.29) and LICENSE (Apache-2.0) on 2027-01-01."
+ },
+ {
+  "name": "Blood Vector",
+  "owner": "osblood",
+  "url": "https://github.com/osblood/blood_vector",
+  "description": "Native vector graphics editor, bezier path designer, and SVG studio written in Blood.",
+  "category": "games-graphics",
+  "subcategory": "vector-editor",
+  "origin": "community",
+  "status": "active",
+  "license": "Apache-2.0",
+  "blood_version": "0.0.29",
+  "verified": true,
+  "source_url": "https://github.com/osblood/blood_vector",
+  "verified_date": "2027-01-01",
+  "tags": [
+   "games-graphics",
+   "vector",
+   "svg"
+  ],
+  "notes": "Provenance: checked osblood/blood_vector workspace.blood (toolchain 0.0.29) and LICENSE (Apache-2.0) on 2027-01-01."
+ },
+ {
+  "name": "Blood Video Director",
+  "owner": "osblood",
+  "url": "https://github.com/osblood/blood_video_director",
+  "description": "Multi-track video director with transcript-driven editing, captions, and visual effects in Blood.",
+  "category": "games-graphics",
+  "subcategory": "video-editor",
+  "origin": "community",
+  "status": "active",
+  "license": "Apache-2.0",
+  "blood_version": "0.0.29",
+  "verified": true,
+  "source_url": "https://github.com/osblood/blood_video_director",
+  "verified_date": "2027-01-01",
+  "tags": [
+   "games-graphics",
+   "video",
+   "captions"
+  ],
+  "notes": "Provenance: checked osblood/blood_video_director workspace.blood (toolchain 0.0.29) and LICENSE (Apache-2.0) on 2027-01-01."
+ },
+ {
   "name": "pdf",
   "owner": "anomalyco",
   "url": "https://github.com/anomalyco/blood/tree/HEAD/pkg/pdf",
@@ -3038,6 +3312,154 @@
    "desktop-productivity"
   ],
   "notes": "Primary: repo README."
+ },
+ {
+  "name": "Blood Business",
+  "owner": "osblood",
+  "url": "https://github.com/osblood/blood_business",
+  "description": "CRM, deals, contracts, books, people, and invoices service and native desktop studio written in Blood over binary RPC.",
+  "category": "desktop-productivity",
+  "subcategory": "crm-erp",
+  "origin": "community",
+  "status": "active",
+  "license": "Apache-2.0",
+  "blood_version": "0.0.29",
+  "verified": true,
+  "source_url": "https://github.com/osblood/blood_business",
+  "verified_date": "2027-01-01",
+  "tags": [
+   "desktop-productivity",
+   "crm",
+   "rpc"
+  ],
+  "notes": "Provenance: checked osblood/blood_business workspace.blood (toolchain 0.0.29) and LICENSE (Apache-2.0) on 2027-01-01."
+ },
+ {
+  "name": "Blood Communicator",
+  "owner": "osblood",
+  "url": "https://github.com/osblood/blood_communicator",
+  "description": "Local-first messaging service and native desktop chat, mail, calendar, and contacts clients written in Blood.",
+  "category": "desktop-productivity",
+  "subcategory": "messaging",
+  "origin": "community",
+  "status": "active",
+  "license": "Apache-2.0",
+  "blood_version": "0.0.29",
+  "verified": true,
+  "source_url": "https://github.com/osblood/blood_communicator",
+  "verified_date": "2027-01-01",
+  "tags": [
+   "desktop-productivity",
+   "chat",
+   "mail"
+  ],
+  "notes": "Provenance: checked osblood/blood_communicator workspace.blood (toolchain 0.0.29) and LICENSE (Apache-2.0) on 2027-01-01."
+ },
+ {
+  "name": "Blood Navigator",
+  "owner": "osblood",
+  "url": "https://github.com/osblood/blood_navigator",
+  "description": "Native GPU desktop shell and app launcher in Blood using BloodHeroUI (PoraUI), featuring file management, native pure-Blood Books reader, Marketplace installer, browser tabs, and OpenRouter/local AI assistant.",
+  "category": "desktop-productivity",
+  "subcategory": "desktop-shell",
+  "origin": "community",
+  "status": "active",
+  "license": "Apache-2.0",
+  "blood_version": "0.0.29",
+  "verified": true,
+  "source_url": "https://github.com/osblood/blood_navigator",
+  "verified_date": "2027-01-01",
+  "tags": [
+   "desktop-productivity",
+   "gui",
+   "poraui"
+  ],
+  "notes": "Provenance: checked osblood/blood_navigator workspace.blood (toolchain 0.0.29) and LICENSE (Apache-2.0) on 2027-01-01."
+ },
+ {
+  "name": "Blood Office",
+  "owner": "osblood",
+  "url": "https://github.com/osblood/blood_office",
+  "description": "Native word processor, spreadsheet, and presentation suite written in Blood with DOCX/XLSX/PPTX/PDF support and directory-based export/import.",
+  "category": "desktop-productivity",
+  "subcategory": "office-suite",
+  "origin": "community",
+  "status": "active",
+  "license": "Apache-2.0",
+  "blood_version": "0.0.29",
+  "verified": true,
+  "source_url": "https://github.com/osblood/blood_office",
+  "verified_date": "2027-01-01",
+  "tags": [
+   "desktop-productivity",
+   "office",
+   "documents"
+  ],
+  "notes": "Provenance: checked osblood/blood_office workspace.blood (toolchain 0.0.29) and LICENSE (Apache-2.0) on 2027-01-01."
+ },
+ {
+  "name": "Blood Planner",
+  "owner": "osblood",
+  "url": "https://github.com/osblood/blood_planner",
+  "description": "Projects, Kanban boards, milestones, SWOT analysis, and time tracking service and desktop app written in Blood.",
+  "category": "desktop-productivity",
+  "subcategory": "project-management",
+  "origin": "community",
+  "status": "active",
+  "license": "Apache-2.0",
+  "blood_version": "0.0.29",
+  "verified": true,
+  "source_url": "https://github.com/osblood/blood_planner",
+  "verified_date": "2027-01-01",
+  "tags": [
+   "desktop-productivity",
+   "planning",
+   "kanban"
+  ],
+  "notes": "Provenance: checked osblood/blood_planner workspace.blood (toolchain 0.0.29) and LICENSE (Apache-2.0) on 2027-01-01."
+ },
+ {
+  "name": "Blood Whiteboard",
+  "owner": "osblood",
+  "url": "https://github.com/osblood/blood_whiteboard",
+  "description": "Collaborative infinite-canvas whiteboard, shapes, diagrams, and presentation studio written in Blood.",
+  "category": "desktop-productivity",
+  "subcategory": "whiteboard",
+  "origin": "community",
+  "status": "active",
+  "license": "Apache-2.0",
+  "blood_version": "0.0.29",
+  "verified": true,
+  "source_url": "https://github.com/osblood/blood_whiteboard",
+  "verified_date": "2027-01-01",
+  "tags": [
+   "desktop-productivity",
+   "whiteboard",
+   "canvas"
+  ],
+  "notes": "Provenance: checked osblood/blood_whiteboard workspace.blood (toolchain 0.0.29) and LICENSE (Apache-2.0) on 2027-01-01."
+ },
+ {
+  "name": "Hero Blood OS (blood_release)",
+  "owner": "osblood",
+  "url": "https://github.com/osblood/blood_release",
+  "description": "Self-contained local desktop workspace distribution written in Blood 0.0.29 for Linux x86_64 and macOS Apple Silicon arm64, bundling Navigator, Office, Business, Planner, Foundry, Communicator, Lab, Proc, offline Voice, and native offline manuals.",
+  "category": "desktop-productivity",
+  "subcategory": "desktop-environment",
+  "origin": "community",
+  "status": "active",
+  "license": "Apache-2.0",
+  "blood_version": "0.0.29",
+  "verified": true,
+  "source_url": "https://github.com/osblood/blood_release",
+  "verified_date": "2027-01-01",
+  "tags": [
+   "desktop-productivity",
+   "release",
+   "linux",
+   "macos"
+  ],
+  "notes": "Provenance: checked osblood/blood_release README.md, LICENSE (Apache-2.0), scripts/install.sh (BLOOD_VERSION=0.0.29), and v0.1.18 release packaging (19 dual-platform apps) on 2027-01-01."
  },
  {
   "name": "crypto",
