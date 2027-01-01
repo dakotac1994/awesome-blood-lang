@@ -4380,6 +4380,28 @@
   "notes": "Primary: repo README/metadata checked 2026-12-30 (created 2026-12-27, 1,415 commits, 58 stars, 12 releases, MIT). Author benchmarks: 364 pages to Markdown 0.40s, table-exact 59% vs next 41%, 11 MB binary; baselines are Python/Java/Chromium tools. Not bloodpdf (HTML-to-PDF only, ilyasakin) or blood-pdf (luisfelipeluis49)."
  },
  {
+  "name": "Tokiobleeds",
+  "owner": "yuriharrison",
+  "url": "https://github.com/yuriharrison/Tokiobleeds",
+  "description": "Nonblocking TCP event loop with per-connection deadlines, resource pools and bounded parallel jobs.",
+  "category": "networking-servers",
+  "subcategory": "tcp-event-loop",
+  "origin": "community",
+  "status": "experimental",
+  "license": "MIT",
+  "blood_version": "0.0.28",
+  "verified": true,
+  "source_url": "https://github.com/yuriharrison/Tokiobleeds/blob/v0.1.0/README.md",
+  "verified_date": "2027-01-01",
+  "tags": [
+   "tcp",
+   "networking",
+   "concurrency",
+   "timers"
+  ],
+  "notes": "Checked the v0.1.0 README, MIT license, package manifest and TCP example. The installation guide specifies Blood 0.0.28. Plain TCP only. Blocking callbacks stall the loop. Tested on macOS and Linux ARM64."
+ },
+ {
   "name": "torrential",
   "owner": "nexxeln",
   "url": "https://github.com/nexxeln/torrential",
