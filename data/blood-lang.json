@@ -2974,6 +2974,29 @@
   "notes": "Primary: repo README/metadata checked 2026-12-27. End-user app; content-source legality/availability not assessed here. macOS 15+ Apple silicon primary."
  },
  {
+  "name": "Cadaver",
+  "owner": "Archee-Studio",
+  "url": "https://github.com/Archee-Studio/cadaver",
+  "description": "Headless command-line program in Blood that reads, edits and converts DWG and DXF drawings and renders them to PNG, SVG and PDF; a port of the Rust library acadrust, released as a research preview for macOS and Linux.",
+  "category": "desktop-productivity",
+  "subcategory": "cad-cli",
+  "origin": "community",
+  "status": "experimental",
+  "license": "MPL-2.0",
+  "blood_version": "0.0.30",
+  "verified": true,
+  "source_url": "https://github.com/Archee-Studio/cadaver",
+  "verified_date": "2027-01-02",
+  "tags": [
+   "cad",
+   "dwg",
+   "dxf",
+   "cli",
+   "agents"
+  ],
+  "notes": "Primary: repo README, LICENSE, docs/release.md and THIRD_PARTY_NOTICES.md checked 2027-01-02 (created 2026-12-26, 3 stars, latest prerelease v0.0.4). Submitted by its maintainer. README states Blood 0.0.30. Port of hakanaktt/acadrust (MPL-2.0). The project lists its own limits: conversions can leave out records and count them, and recent output has not been opened in AutoCAD."
+ },
+ {
   "name": "DiskPulse",
   "owner": "ngutman",
   "url": "https://github.com/ngutman/diskpulse",
