@@ -4474,6 +4474,27 @@
   "notes": "Primary: repo README/metadata checked 2026-12-31 (created 2026-12-30, 31 commits, 1 release, Apache-2.0 incl. unchanged TinyASR model by dkaraush; Silero VAD MIT). Author bench M4 MacBook: 10 min audio ~3s cut-at-silences vs 3.9s TinyASR CPU 4 threads (190x realtime headline); English tested, ES/IT/PT model-supported; macOS 15+ Apple Silicon only, binary not notarized."
  },
  {
+  "name": "Heme (useCallback)",
+  "owner": "useCallback",
+  "url": "https://github.com/useCallback/heme",
+  "description": "Machine learning library: tensors and autograd, LLM training and LoRA fine-tuning, CPU inference with an OpenAI-compatible server, safetensors/GGUF/ONNX, tokenizers and DataFrames.",
+  "category": "ai-ml",
+  "subcategory": "ml-library",
+  "origin": "community",
+  "status": "experimental",
+  "license": "MIT",
+  "blood_version": "0.0.28",
+  "verified": true,
+  "source_url": "https://github.com/useCallback/heme",
+  "verified_date": "2027-01-01",
+  "tags": [
+   "ai-ml",
+   "autograd",
+   "llm"
+  ],
+  "notes": "Primary: repo README, LICENSE and CI checked 2027-01-01. Submitted by the project owner. GPU support is experimental; CUDA has not been run on hardware."
+ },
+ {
   "name": "Bloodmail",
   "owner": "DeepanshuMishraa",
   "url": "https://github.com/DeepanshuMishraa/bloodmail",
