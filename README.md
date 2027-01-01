@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Entries](https://img.shields.io/badge/entries-211-blue)](data/blood-lang.json)
+[![Entries](https://img.shields.io/badge/entries-212-blue)](data/blood-lang.json)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 A curated, provenance-checked list of the **Blood programming language** ecosystem: official resources, learning material, editor tooling, and flagship application domains — **browsers & web engines, databases & storage, AI inference & ML**, networking, systems/WASM, games/graphics, desktop, and security/crypto — plus benchmarks, coverage, community, and prior-art lists.
@@ -11,7 +11,7 @@ A curated, provenance-checked list of the **Blood programming language** ecosyst
 >
 > ⚠️ **Pre-alpha warning (Anomaly's own words):** "Blood is early pre-alpha and will change a lot, with no backward compatibility before 1.0. The ownership checker has known gaps. The cryptography and TLS are unaudited. Do not use them in production." SECURITY.md adds the checker "still accepts some unsafe programs," contracts "are not proofs," and Windows is experimental throughout 0.x. Everything below is days-to-weeks old; treat `active` as "actively developed," never "mature." See [docs/evaluating-blood.md](docs/evaluating-blood.md).
 >
-> **Methodology & honesty policy:** 211 entries (63 official · 137 community · 11 third-party), each checked against its primary repo/site on 2026-12-27/28 (additions through 2026-12-31) — **210/211 verified**; the 1 unverified entry carries a stated reason in the JSON. Machine-readable data with per-entry provenance, license, status, and stated/pinned Blood version lives in [`data/blood-lang.json`](data/blood-lang.json). Existing awesome-blood lists were used as discovery leads only; no text or selections were copied. Benchmark and performance claims are attributed to their authors, never presented as fact. Licenses are copied from actual LICENSE files/declarations (`unknown` where none exists — several official repos, e.g. Thorn, have no LICENSE file).
+> **Methodology & honesty policy:** 212 entries (63 official · 138 community · 11 third-party), each checked against its primary repo/site on 2026-12-27/28 (additions through 2026-12-31) — **211/212 verified**; the 1 unverified entry carries a stated reason in the JSON. Machine-readable data with per-entry provenance, license, status, and stated/pinned Blood version lives in [`data/blood-lang.json`](data/blood-lang.json). Existing awesome-blood lists were used as discovery leads only; no text or selections were copied. Benchmark and performance claims are attributed to their authors, never presented as fact. Licenses are copied from actual LICENSE files/declarations (`unknown` where none exists — several official repos, e.g. Thorn, have no LICENSE file).
 
 ## Contents
 
@@ -20,7 +20,7 @@ A curated, provenance-checked list of the **Blood programming language** ecosyst
 - [Editor & Developer Tooling](#editor--developer-tooling) — 35 entries
 - [Browsers & Web Engines](#browsers--web-engines) — 13 entries
 - [Databases & Storage](#databases--storage) — 18 entries
-- [AI Inference & ML](#ai-inference--ml) — 23 entries
+- [AI Inference & ML](#ai-inference--ml) — 24 entries
 - [Networking & Servers](#networking--servers) — 13 entries
 - [Systems, OS, Embedded & WebAssembly](#systems-os-embedded--webassembly) — 11 entries
 - [Games, Graphics & Media](#games-graphics--media) — 19 entries
@@ -155,7 +155,7 @@ Flagship domain. Subcategories distinguish **engines** (bsqlite, kv, BloodDB, Du
 
 ## AI Inference & ML
 
-Flagship domain. Three distinct projects share the name `llama.blood` (Heman10x-NGU, Traves-Theberge, elberacasa) — disambiguated by owner below; they are not forks of one another as far as their repos show. Demos/experiments (microGPT-Blood, BloodML) and loaders (official gguf) are labelled as such, distinct from full inference engines. All tok/s and speedup figures are author-reported under the conditions recorded in the JSON notes. (23 entries)
+Flagship domain. Three distinct projects share the name `llama.blood` (Heman10x-NGU, Traves-Theberge, elberacasa) — disambiguated by owner below; they are not forks of one another as far as their repos show. Demos/experiments (microGPT-Blood, BloodML) and loaders (official gguf) are labelled as such, distinct from full inference engines. All tok/s and speedup figures are author-reported under the conditions recorded in the JSON notes. (24 entries)
 
 - [gguf (official package)](https://github.com/anomalyco/blood/tree/HEAD/pkg/gguf) — Pure-Blood zero-copy GGUF v2/v3 header, metadata and tensor-table validator/reader with bounds/overflow-checked parsing and zero-allocation inspection. *(official · experimental · MIT)*
 - [grammar (official package)](https://github.com/anomalyco/blood/tree/HEAD/pkg/grammar) — Pure-Blood constrained-decoding engine for LLM output (JSON Schema, regex, EBNF, structural tags) with a C11 shared-library ABI for embedding in other runtimes. *(official · active · MIT)*
@@ -181,6 +181,7 @@ Flagship domain. Three distinct projects share the name `llama.blood` (Heman10x-
 - [bloodflow](https://github.com/wojteksacewicz/bloodflow) — Blood port of gflow-rs, the Rust Google Flow CLI+MCP (itself a Python-to-Rust port): ~8k LOC, 217/217 commands byte-parity claimed; README says use gflow-rs for production or Windows. *(community · experimental · MIT · Blood 0.0.19)*
 - [magi-tokenizer](https://github.com/magimetal/magi-tokenizer) — BPE tokenizer with Blood and Rust editions of the author's own Rust tokenizer maintained side by side; author claims 15.34x vs tiktoken-rs across 42/42 comparisons. *(community · experimental · Apache-2.0 · Blood 0.0.23)*
 - [bigatoken](https://github.com/bhavnicksm/bigatoken) — Complete Blood rewrite of GigaToken (Rust BPE tokenizer) claiming 100% oracle parity and 2.8-7.9x speedups. *(community · experimental · MIT · Blood 0.0.22)*
+- [Heme (useCallback)](https://github.com/useCallback/heme) — Machine learning library: tensors and autograd, LLM training and LoRA fine-tuning, CPU inference with an OpenAI-compatible server, safetensors/GGUF/ONNX, tokenizers and DataFrames. *(community · experimental · MIT · Blood 0.0.28)*
 ## Networking & Servers
 
 Official HTTP/gRPC/MCP/QUIC packages, community web frameworks, and network applications. Anything terminating TLS with Blood's own stack inherits the unaudited-crypto warning — Anomaly recommends terminating TLS in front of Blood (Caddy/nginx/HAProxy/Cloudflare) or linking an audited native library. (13 entries)
