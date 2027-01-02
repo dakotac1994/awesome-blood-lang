@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Entries](https://img.shields.io/badge/entries-212-blue)](data/blood-lang.json)
+[![Entries](https://img.shields.io/badge/entries-213-blue)](data/blood-lang.json)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 A curated, provenance-checked list of the **Blood programming language** ecosystem: official resources, learning material, editor tooling, and flagship application domains — **browsers & web engines, databases & storage, AI inference & ML**, networking, systems/WASM, games/graphics, desktop, and security/crypto — plus benchmarks, coverage, community, and prior-art lists.
@@ -11,7 +11,7 @@ A curated, provenance-checked list of the **Blood programming language** ecosyst
 >
 > ⚠️ **Pre-alpha warning (Anomaly's own words):** "Blood is early pre-alpha and will change a lot, with no backward compatibility before 1.0. The ownership checker has known gaps. The cryptography and TLS are unaudited. Do not use them in production." SECURITY.md adds the checker "still accepts some unsafe programs," contracts "are not proofs," and Windows is experimental throughout 0.x. Everything below is days-to-weeks old; treat `active` as "actively developed," never "mature." See [docs/evaluating-blood.md](docs/evaluating-blood.md).
 >
-> **Methodology & honesty policy:** 212 entries (63 official · 138 community · 11 third-party), each checked against its primary repo/site on 2026-12-27/28 (additions through 2027-01-01) — **211/212 verified**; the 1 unverified entry carries a stated reason in the JSON. Machine-readable data with per-entry provenance, license, status, and stated/pinned Blood version lives in [`data/blood-lang.json`](data/blood-lang.json). Existing awesome-blood lists were used as discovery leads only; no text or selections were copied. Benchmark and performance claims are attributed to their authors, never presented as fact. Licenses are copied from actual LICENSE files/declarations (`unknown` where none exists — several official repos, e.g. Thorn, have no LICENSE file).
+> **Methodology & honesty policy:** 213 entries (63 official · 139 community · 11 third-party), each checked against its primary repo/site on 2026-12-27/28 (additions through 2027-01-01) — **212/213 verified**; the 1 unverified entry carries a stated reason in the JSON. Machine-readable data with per-entry provenance, license, status, and stated/pinned Blood version lives in [`data/blood-lang.json`](data/blood-lang.json). Existing awesome-blood lists were used as discovery leads only; no text or selections were copied. Benchmark and performance claims are attributed to their authors, never presented as fact. Licenses are copied from actual LICENSE files/declarations (`unknown` where none exists — several official repos, e.g. Thorn, have no LICENSE file).
 
 ## Contents
 
@@ -21,7 +21,7 @@ A curated, provenance-checked list of the **Blood programming language** ecosyst
 - [Browsers & Web Engines](#browsers--web-engines) — 13 entries
 - [Databases & Storage](#databases--storage) — 18 entries
 - [AI Inference & ML](#ai-inference--ml) — 23 entries
-- [Networking & Servers](#networking--servers) — 13 entries
+- [Networking & Servers](#networking--servers) — 14 entries
 - [Systems, OS, Embedded & WebAssembly](#systems-os-embedded--webassembly) — 12 entries
 - [Games, Graphics & Media](#games-graphics--media) — 19 entries
 - [Desktop, Office & Productivity](#desktop-office--productivity) — 12 entries
@@ -183,7 +183,7 @@ Flagship domain. Three distinct projects share the name `llama.blood` (Heman10x-
 - [bigatoken](https://github.com/bhavnicksm/bigatoken) — Complete Blood rewrite of GigaToken (Rust BPE tokenizer) claiming 100% oracle parity and 2.8-7.9x speedups. *(community · experimental · MIT · Blood 0.0.22)*
 ## Networking & Servers
 
-Official HTTP/gRPC/MCP/QUIC packages, community web frameworks, and network applications. Anything terminating TLS with Blood's own stack inherits the unaudited-crypto warning — Anomaly recommends terminating TLS in front of Blood (Caddy/nginx/HAProxy/Cloudflare) or linking an audited native library. (13 entries)
+Official HTTP/gRPC/MCP/QUIC packages, community web frameworks, and network applications. Anything terminating TLS with Blood's own stack inherits the unaudited-crypto warning — Anomaly recommends terminating TLS in front of Blood (Caddy/nginx/HAProxy/Cloudflare) or linking an audited native library. (14 entries)
 
 - [grpc (official package)](https://github.com/anomalyco/blood/tree/HEAD/pkg/grpc) — gRPC clients and servers in Blood (streaming, metadata, deadlines, cancellation) over pkg/http and pkg/tls, with Protobuf code generation via pkg/proto.gen. *(official · active · MIT)*
 - [http (official package)](https://github.com/anomalyco/blood/tree/HEAD/pkg/http) — HTTP/1.1 and HTTP/2 clients and servers in Blood with routing, forms, cookies, HTML, SSE and WebSockets, plus @derive(http.Api) router/client generation; HTTP/3 available via pkg/http.h3 over QUIC. *(official · active · MIT)*
@@ -191,6 +191,7 @@ Official HTTP/gRPC/MCP/QUIC packages, community web frameworks, and network appl
 - [quic (official package)](https://github.com/anomalyco/blood/tree/HEAD/pkg/quic) — Interoperable QUIC v1 transport for Blood (RFC 9000/9001/9002 and extensions) backed by libngtcp2 and OpenSSL through a narrow C shim, with pure-Blood wire primitives. *(official · experimental · MIT)*
 - [Artery](https://github.com/DavideCarvalho/artery) — Batteries-included full-stack framework: controllers, ORM, React/Vue/Svelte pages, jobs, cache, sessions, mail, realtime and i18n. *(community · experimental · MIT · Blood 0.0.22 or 0.0.23)*
 - [Bloodfrost](https://github.com/getbloodfrost/bloodfrost) — Single-binary OpenAI-compatible LLM gateway written in Blood 0.0.25: streaming SSE proxying, model-alias rewriting, Argon2id accounts, teams/RBAC, virtual keys, budgets/rate limits and an embedded admin console. *(community · active · Apache-2.0 · Blood 0.0.25)*
+- [Bloodsaw](https://github.com/advany/bloodsaw) — Self-hosted log management in one Blood program (author: 2.5 MB download): point an existing Datadog Agent, OpenTelemetry, Filebeat, Promtail/Alloy, Splunk or syslog sender at it instead of Datadog/Elasticsearch/Loki, with Datadog-style search, log patterns, webhook alerts and MCP tools for agents; author benchmarks claim faster ingest/search and far less disk/memory than VictoriaLogs/Elasticsearch/Loki on the same machine — author's measurements, not endorsed. v0.1.0 (2027-01-01), single machine only, no secret redaction, security not yet externally checked. *(community · experimental · MIT · Blood 0.0.28)*
 - [btorrent](https://github.com/nexxeln/btorrent) — BitTorrent library modeled on libtorrent: TCP/uTP/WebRTC, v1/v2/hybrid torrents, magnet links, DHT, trackers, web seeds and I2P, with C and Python interfaces. *(community · experimental · MIT · Blood 0.0.19 (exactly; newer tried and failing))*
 - [bxum](https://github.com/ryuzcorp/bxum) — Axum-style routing, extractors and middleware built only on Blood's standard library, including its HTTP/1.1 server. *(community · experimental · MIT · Blood 0.0.25)*
 - [redweft](https://github.com/danjdewhurst/redweft) — Agent-first web framework whose routes can be inspected and exercised offline, then served as HTML/JSON with OpenAPI and MCP surfaces. *(community · experimental · MIT · Blood 0.0.25)*
