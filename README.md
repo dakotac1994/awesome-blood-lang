@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Entries](https://img.shields.io/badge/entries-211-blue)](data/blood-lang.json)
+[![Entries](https://img.shields.io/badge/entries-212-blue)](data/blood-lang.json)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 A curated, provenance-checked list of the **Blood programming language** ecosystem: official resources, learning material, editor tooling, and flagship application domains — **browsers & web engines, databases & storage, AI inference & ML**, networking, systems/WASM, games/graphics, desktop, and security/crypto — plus benchmarks, coverage, community, and prior-art lists.
@@ -11,7 +11,7 @@ A curated, provenance-checked list of the **Blood programming language** ecosyst
 >
 > ⚠️ **Pre-alpha warning (Anomaly's own words):** "Blood is early pre-alpha and will change a lot, with no backward compatibility before 1.0. The ownership checker has known gaps. The cryptography and TLS are unaudited. Do not use them in production." SECURITY.md adds the checker "still accepts some unsafe programs," contracts "are not proofs," and Windows is experimental throughout 0.x. Everything below is days-to-weeks old; treat `active` as "actively developed," never "mature." See [docs/evaluating-blood.md](docs/evaluating-blood.md).
 >
-> **Methodology & honesty policy:** 211 entries (63 official · 137 community · 11 third-party), each checked against its primary repo/site on 2026-12-27/28 (additions through 2026-12-31) — **210/211 verified**; the 1 unverified entry carries a stated reason in the JSON. Machine-readable data with per-entry provenance, license, status, and stated/pinned Blood version lives in [`data/blood-lang.json`](data/blood-lang.json). Existing awesome-blood lists were used as discovery leads only; no text or selections were copied. Benchmark and performance claims are attributed to their authors, never presented as fact. Licenses are copied from actual LICENSE files/declarations (`unknown` where none exists — several official repos, e.g. Thorn, have no LICENSE file).
+> **Methodology & honesty policy:** 212 entries (63 official · 138 community · 11 third-party), each checked against its primary repo/site on 2026-12-27/28 (additions through 2027-01-01) — **211/212 verified**; the 1 unverified entry carries a stated reason in the JSON. Machine-readable data with per-entry provenance, license, status, and stated/pinned Blood version lives in [`data/blood-lang.json`](data/blood-lang.json). Existing awesome-blood lists were used as discovery leads only; no text or selections were copied. Benchmark and performance claims are attributed to their authors, never presented as fact. Licenses are copied from actual LICENSE files/declarations (`unknown` where none exists — several official repos, e.g. Thorn, have no LICENSE file).
 
 ## Contents
 
@@ -22,7 +22,7 @@ A curated, provenance-checked list of the **Blood programming language** ecosyst
 - [Databases & Storage](#databases--storage) — 18 entries
 - [AI Inference & ML](#ai-inference--ml) — 23 entries
 - [Networking & Servers](#networking--servers) — 13 entries
-- [Systems, OS, Embedded & WebAssembly](#systems-os-embedded--webassembly) — 11 entries
+- [Systems, OS, Embedded & WebAssembly](#systems-os-embedded--webassembly) — 12 entries
 - [Games, Graphics & Media](#games-graphics--media) — 19 entries
 - [Desktop, Office & Productivity](#desktop-office--productivity) — 12 entries
 - [Security & Cryptography](#security--cryptography) — 9 entries
@@ -201,13 +201,14 @@ Official HTTP/gRPC/MCP/QUIC packages, community web frameworks, and network appl
 - [Bloodana](https://github.com/grotadmorv/bloodana) — Grafana rebuilt in Blood: dashboards (26 panel kinds), PromQL, transformations and alerting in one self-hosted program, Prometheus/Loki/CSV/JSON sources, Grafana import/export; author benchmark claims 11 MB binary and Grafana OOM in ~7s at 500 watchers on 1 GB while Bloodana keeps running — author's measurements, not endorsed. *(community · experimental · MIT · Blood 0.0.26)*
 ## Systems, OS, Embedded & WebAssembly
 
-The compiler and standard library, an OS experiment, a WASM runtime, embedded tooling, mobile frameworks, language implementations written in Blood, and a container engine. (11 entries)
+The compiler and standard library, an OS experiment, a WASM runtime, embedded tooling, mobile frameworks, language implementations written in Blood, a container engine, and an agent sandbox. (12 entries)
 
 - [Blood compiler (compiler/)](https://github.com/anomalyco/blood/tree/HEAD/compiler) — Self-hosting Blood compiler source inside the main repository. *(official · active · MIT)*
 - [Blood standard library (std/)](https://github.com/anomalyco/blood/tree/HEAD/std) — In-repo standard library: core types, collections, JSON, crypto, compress, tasks/concurrency, sys services, SIMD and more; browsable via blood guide std / blood map. *(official · active · MIT)*
 - [Blood Native](https://github.com/erkamyaman/blood-native) — Framework for building iOS and Android apps in Blood with real native views, run through Expo. *(community · active · MIT · Blood 0.0.23)*
 - [Blood OS](https://github.com/rezk2ll/blood-os) — Desktop operating system written from scratch in Blood, from boot sector to web browser, with windowed desktop, terminal, editor, Markdown viewer, its own TCP stack and a 3D game; boots in QEMU, parts also run in the browser. *(community · experimental · MIT · Blood 0.0.22)*
 - [blood-esp](https://github.com/nskier/blood-esp) — Bare-metal ESP32-C6 (RISC-V RV32IMAC) toolchain for Blood: peripheral register definitions, HAL, pure-Blood TCP/IP stack and an IR retargeter, running firmware without ESP-IDF/FreeRTOS on stock Blood 0.0.25. *(community · experimental · MIT · Blood 0.0.25)*
+- [Bloodhut](https://github.com/ogentoai/bloodhut) — Agent sandboxes in Blood that start as a simulated shell (author: 12 KB, ~0.1 ms) and transparently become a real Linux microVM (Debian/Python/Node/git/gcc/Docker) when a command exceeds the simulation, same files throughout; HTTP create/run/fork/sleep API, vendored bloodkit shell + Mitosis machines, Apple-silicon first version with security explicitly unreviewed. *(community · experimental · MIT · Blood 0.0.28)*
 - [bloodywasm](https://github.com/ilyasakin/bloodywasm) — Pure-Blood WebAssembly 1.0 + WASI Preview 1 runtime (bulk memory, v128 SIMD) with zero unsafe and zero host syscalls, shipped as native CLI, C ABI and a zero-import Wasm-in-Wasm build with browser playground. *(community · active · MIT)*
 - [Bone Native](https://github.com/tuancookiez-hub/bone-native) — Framework for iPhone and Android apps in pure Blood with the phones' own native views and no Swift/Java/Kotlin/JavaScript files in app or framework (except a small Swift alarm shim). *(community · experimental · MIT · Blood 0.0.25)*
 - [Firefly](https://github.com/OneNoted/blood-firefly) — Headless 16-bit software computer with 4,096 words of RAM that you can step instruction by instruction, with its own assembler, small language, shell OS and pen plotter. *(community · active · unknown)*
