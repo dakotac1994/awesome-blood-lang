@@ -2272,6 +2272,33 @@
   "notes": "Primary: repo README/metadata checked 2026-12-27. Gateway/proxy in front of model providers — not an inference engine. Author's pre-alpha security notice: built on Blood 0.0.25 whose std.crypto is unaudited; terminate TLS in a hardened reverse proxy and bind management endpoints to loopback/private mesh. Treat as unaudited."
  },
  {
+  "name": "Bloodsaw",
+  "owner": "advany",
+  "url": "https://github.com/advany/bloodsaw",
+  "description": "Self-hosted log management in one Blood program (author: 2.5 MB download): existing Datadog Agent, OpenTelemetry, Filebeat/Logstash, Promtail/Alloy, Splunk or syslog senders point at it instead of Datadog/Elasticsearch/Loki, with Datadog-style search, log patterns, webhook alerts, search/count API and MCP tools for agents. Author benchmarks claim 3.2M lines/s ingest and far less disk/memory than VictoriaLogs/Elasticsearch/Loki on the same machine — author's measurements, unverified here.",
+  "category": "networking-servers",
+  "subcategory": "observability-logs",
+  "origin": "community",
+  "status": "experimental",
+  "license": "MIT",
+  "blood_version": "0.0.28",
+  "verified": true,
+  "source_url": "https://github.com/advany/bloodsaw",
+  "verified_date": "2027-01-01",
+  "tags": [
+   "observability",
+   "logs",
+   "log-management",
+   "datadog",
+   "loki",
+   "elasticsearch",
+   "opentelemetry",
+   "mcp",
+   "self-hosted"
+  ],
+  "notes": "Primary: repo README/metadata/package.blood checked 2027-01-01 (created 2026-12-31, 26 commits, 7 stars, 0 forks, 1 release, MIT LICENSE file, topics include blood-lang/datadog/observability; package.blood pins toolchain 0.0.28, version 0.1.0 released 2027-01-01 per README). Runs on Apple-silicon macOS 15 and Linux glibc 2.34+. Author-stated limits: brand new, security not yet checked by anyone outside, single machine (no clustering/failover), no secret redaction, one API key/no roles, no dashboards/metrics/traces; author advises dual-sending for a while and keeping secrets out of logs. Cost comparison vs Datadog list price and all speed/disk/memory figures are the author's, attributed not endorsed. Not made by Datadog per README."
+ },
+ {
   "name": "btorrent",
   "owner": "nexxeln",
   "url": "https://github.com/nexxeln/btorrent",
