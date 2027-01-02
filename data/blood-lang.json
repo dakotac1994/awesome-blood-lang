@@ -4618,5 +4618,31 @@
    "systems"
   ],
   "notes": "Primary: repo README/metadata checked 2027-01-01 (created 2026-12-31, 13 commits, 57 stars, 5 forks, MIT LICENSE file, topics include blood-lang/sandbox/microvm; requires Blood 0.0.28 in ~/.blood plus LLVM 22). Simulated shell is vendored bloodkit by Ilyas Akin with changes; machines are Mitosis by jackoregankenny, unchanged; both MIT per THIRD-PARTY.md. Author-stated limits: first version for Apple silicon Macs, security unreviewed ('don't let strangers in'), huts lost on stop, ~120 machines max. Speed/memory figures are author's M1 Max measurements, attributed not endorsed."
+ },
+ {
+  "name": "blood-mp",
+  "owner": "abeb021",
+  "url": "https://github.com/abeb021/blood-mp",
+  "description": "Native media player written in Blood on mpv/libmpv (FFmpeg codecs, libass overlays): controller, settings, dual subtitles with dialogue search/replay, tracks, playlist, resume and Linux MPRIS in pure Blood modules, direct libmpv FFI in src/mpv.blood with no C bridge and no external Blood packages; v0.2.0 builds for Linux, macOS arm64 and Windows x86_64 plus NixOS/Home Manager modules. Author figures: 688 KiB frontend binary, 103 ms startup to first frame, 52 MB idle memory (Linux x86_64, 1080p60 H.264/AAC, 3-run median) — author's measurements, unverified here.",
+  "category": "games-graphics",
+  "subcategory": "media-player",
+  "origin": "community",
+  "status": "active",
+  "license": "MIT",
+  "blood_version": "0.0.26",
+  "verified": true,
+  "source_url": "https://abeb021.github.io/blood-mp/",
+  "verified_date": "2027-01-01",
+  "tags": [
+   "media-player",
+   "mpv",
+   "libmpv",
+   "video",
+   "audio",
+   "subtitles",
+   "mpris",
+   "nixos"
+  ],
+  "notes": "Primary: project site abeb021.github.io/blood-mp (links source repo github.com/abeb021/blood-mp) + repo metadata/releases checked 2027-01-01 (created 2026-12-29, 105 commits, 12 stars, 1 fork, 0 open issues, MIT license, topics blood/blood-lang/media-player, pushed 2027-01-02 UTC; releases v0.1.0 and v0.2.0 both 2026-12-30). Site states source builds need Blood 0.0.26, clang/lld and libmpv 0.37+ (Linux system libmpv 0.37-0.42, macOS Homebrew mpv, Windows bundled libmpv-2.dll); mpv.conf is parsed/validated in Blood and script/IPC/TLS-disabling options are rejected, input.conf never loaded. Author claims 301 automated tests on Linux plus ASan/UBSan and headless Wayland GUI smoke in CI, multi-platform CI builds — not re-run here. Days-old project on a pre-alpha language; playback engine itself is upstream mpv/FFmpeg/libass, Blood owns the controller/panels/integration."
  }
 ]
