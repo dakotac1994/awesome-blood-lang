@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Entries](https://img.shields.io/badge/entries-213-blue)](data/blood-lang.json)
+[![Entries](https://img.shields.io/badge/entries-214-blue)](data/blood-lang.json)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 A curated, provenance-checked list of the **Blood programming language** ecosystem: official resources, learning material, editor tooling, and flagship application domains — **browsers & web engines, databases & storage, AI inference & ML**, networking, systems/WASM, games/graphics, desktop, and security/crypto — plus benchmarks, coverage, community, and prior-art lists.
@@ -11,7 +11,7 @@ A curated, provenance-checked list of the **Blood programming language** ecosyst
 >
 > ⚠️ **Pre-alpha warning (Anomaly's own words):** "Blood is early pre-alpha and will change a lot, with no backward compatibility before 1.0. The ownership checker has known gaps. The cryptography and TLS are unaudited. Do not use them in production." SECURITY.md adds the checker "still accepts some unsafe programs," contracts "are not proofs," and Windows is experimental throughout 0.x. Everything below is days-to-weeks old; treat `active` as "actively developed," never "mature." See [docs/evaluating-blood.md](docs/evaluating-blood.md).
 >
-> **Methodology & honesty policy:** 213 entries (63 official · 139 community · 11 third-party), each checked against its primary repo/site on 2026-12-27/28 (additions through 2027-01-01) — **212/213 verified**; the 1 unverified entry carries a stated reason in the JSON. Machine-readable data with per-entry provenance, license, status, and stated/pinned Blood version lives in [`data/blood-lang.json`](data/blood-lang.json). Existing awesome-blood lists were used as discovery leads only; no text or selections were copied. Benchmark and performance claims are attributed to their authors, never presented as fact. Licenses are copied from actual LICENSE files/declarations (`unknown` where none exists — several official repos, e.g. Thorn, have no LICENSE file).
+> **Methodology & honesty policy:** 214 entries (63 official · 140 community · 11 third-party), each checked against its primary repo/site on 2026-12-27/28 (additions through 2027-01-01) — **213/214 verified**; the 1 unverified entry carries a stated reason in the JSON. Machine-readable data with per-entry provenance, license, status, and stated/pinned Blood version lives in [`data/blood-lang.json`](data/blood-lang.json). Existing awesome-blood lists were used as discovery leads only; no text or selections were copied. Benchmark and performance claims are attributed to their authors, never presented as fact. Licenses are copied from actual LICENSE files/declarations (`unknown` where none exists — several official repos, e.g. Thorn, have no LICENSE file).
 
 ## Contents
 
@@ -23,7 +23,7 @@ A curated, provenance-checked list of the **Blood programming language** ecosyst
 - [AI Inference & ML](#ai-inference--ml) — 23 entries
 - [Networking & Servers](#networking--servers) — 14 entries
 - [Systems, OS, Embedded & WebAssembly](#systems-os-embedded--webassembly) — 12 entries
-- [Games, Graphics & Media](#games-graphics--media) — 19 entries
+- [Games, Graphics & Media](#games-graphics--media) — 20 entries
 - [Desktop, Office & Productivity](#desktop-office--productivity) — 12 entries
 - [Security & Cryptography](#security--cryptography) — 9 entries
 - [First-Party Packages (General)](#first-party-packages-general) — 4 entries
@@ -219,7 +219,7 @@ The compiler and standard library, an OS experiment, a WASM runtime, embedded to
 
 ## Games, Graphics & Media
 
-Official UI/audio/image/shader packages and Bloodshot film studio, plus community game engines, games, and renderers. (19 entries)
+Official UI/audio/image/shader packages and Bloodshot film studio, plus community game engines, games, and renderers. (20 entries)
 
 - [audio](https://github.com/anomalyco/blood/tree/HEAD/pkg/audio) — Sound synthesis, scores and ready-made effects (with audio.sfx). *(official · active · MIT · Blood tracks compiler release tag (blood pkg add))*
 - [Bloodshot](https://github.com/anomalyco/bloodshot) — Code-first film studio written in Blood by Anomaly: 3D modeling, path tracing, simulation/FX, 2D motion graphics, compositing, editing and sound mixing in one codebase, each film compiling to a single ~5 MB native binary with deterministic per-frame rendering. *(official · experimental · MIT · Blood 0.0.23)*
@@ -229,6 +229,7 @@ Official UI/audio/image/shader packages and Bloodshot film studio, plus communit
 - [b2d](https://github.com/bjarneo/b2d) — Fast 2D/3D game engine for Linux and Android in Blood with a callback-free loop API and ten single-file example games whose art and sound are generated in code. *(community · active · MIT · Blood 0.0.22)*
 - [blooddoom](https://github.com/ilyasakin/blooddoom) — DOOM engine written from scratch in Blood that plays .wad files in the terminal or the browser. *(community · active · MIT)*
 - [blood-media](https://github.com/mweinbach/blood-media) — Pure-Blood clean-room media toolkit aiming at FFmpeg's container/codec/HDR/spatial-audio stack as a CLI, library, C ABI and WebAssembly module, with an agent JSON job interface; early workspace scaffold (0.1.0-dev) with planned-vs-implemented format counts reported by its summary command. *(community · experimental · unknown · Blood 0.0.23)*
+- [blood-mp](https://github.com/abeb021/blood-mp) — Native media player written in Blood on mpv/libmpv (FFmpeg codecs, libass overlays): keyboard-first controller, settings, dual subtitles with dialogue search/replay, tracks, playlist, resume and Linux MPRIS are Blood modules with no external Blood packages and no C bridge (one `src/mpv.blood` FFI file); v0.2.0 builds for Linux x86_64 (AppImage/tarball, NixOS/Home Manager modules), macOS arm64 (Homebrew mpv) and Windows x86_64 (bundled libmpv-2.dll), site at abeb021.github.io/blood-mp. Author figures: 688 KiB frontend binary, 103 ms startup to first frame, 52 MB idle (Linux x86_64, 1080p60, 3-run median) — author's measurements, not endorsed. *(community · active · MIT · Blood 0.0.26)*
 - [bloodmotion](https://github.com/bikinmotion/bloodmotion) — HTML-to-video engine written in Blood: renders HTML/CSS/SVG/canvas/WebGL/GSAP animations to MP4/WebM/MOV/GIF from the CLI with no Chrome, Puppeteer or GPU. *(community · active · Apache-2.0)*
 - [Bloodopolis](https://github.com/SuarezPM/bloodopolis) — Port of the Micropolis city simulation to Blood that runs 1,000 cities at once in a browser tab. *(community · active · GPL-3.0 · Blood 0.0.23)*
 - [Fletch](https://github.com/jonathanperis/fletch) — Native 2D/3D game and graphics engine in Blood: pure-core rendering, physics, animation, terrain, text and streaming audio across 7 backends (headless software, Metal, Vulkan, D3D11, Wasm WebGPU/WebGL2). *(community · experimental · MIT OR Apache-2.0 · Blood 0.0.22)*
