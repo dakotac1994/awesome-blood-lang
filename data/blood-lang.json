@@ -4568,5 +4568,28 @@
    "developer-tool"
   ],
   "notes": "Primary: repo README/metadata checked 2026-12-31 (created 2026-12-23, 3 stars, MIT, pushed 2026-12-30). Author benchmarks (M4 Pro: 90MB equal in 3.7ms vs GNU diff 45.4ms, far lower memory) are the author's measurements, attributed not endorsed. Same author as Patch (listed). Distinct from ibraschwan/blood-diff and maria-rcks/bdiff."
+ },
+ {
+  "name": "Bloodhut",
+  "owner": "ogentoai",
+  "url": "https://github.com/ogentoai/bloodhut",
+  "description": "Agent sandboxes written in Blood that start as a simulated shell (author: 12 KB, ~0.1 ms) and transparently become a real Linux microVM (Debian, Python, Node, git, gcc, Docker) when a command exceeds the simulation, with the same files; HTTP API for create/run/fork/sleep/delete, Apple silicon first version.",
+  "category": "systems-wasm",
+  "subcategory": "agent-sandbox",
+  "origin": "community",
+  "status": "experimental",
+  "license": "MIT",
+  "blood_version": "0.0.28",
+  "verified": true,
+  "source_url": "https://github.com/ogentoai/bloodhut",
+  "verified_date": "2027-01-01",
+  "tags": [
+   "sandbox",
+   "microvm",
+   "ai-agents",
+   "virtual-machine",
+   "systems"
+  ],
+  "notes": "Primary: repo README/metadata checked 2027-01-01 (created 2026-12-31, 13 commits, 57 stars, 5 forks, MIT LICENSE file, topics include blood-lang/sandbox/microvm; requires Blood 0.0.28 in ~/.blood plus LLVM 22). Simulated shell is vendored bloodkit by Ilyas Akin with changes; machines are Mitosis by jackoregankenny, unchanged; both MIT per THIRD-PARTY.md. Author-stated limits: first version for Apple silicon Macs, security unreviewed ('don't let strangers in'), huts lost on stop, ~120 machines max. Speed/memory figures are author's M1 Max measurements, attributed not endorsed."
  }
 ]
